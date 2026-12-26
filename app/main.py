@@ -4,8 +4,6 @@ from ingest import Ingest
 app = FastAPI()
 file_path = 'data/mdu-common-ordinance.pdf'
 
-obj = Ingest(file_path) 
-
 
 app.include_router(ask.router)
 
