@@ -9,6 +9,10 @@ class Retriever:
         result = ollama.embed(model='embeddinggemma',input=text)
         return result.embeddings[0]
 
+    def _embed_many(self,text):
+        result = ollama.embed(model='embeddinggemma',input=text)
+        return result.embeddings
+
     def search(self,text, top_k = 3, threshold = 0.75):
         question_vector = self._embed(f"task: search result | query: {text}")
 

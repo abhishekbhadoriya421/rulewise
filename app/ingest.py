@@ -31,7 +31,8 @@ class Ingest:
             ids=ids,
             metadatas=metadatas,
             documents=documents,
-            embeddings=[self.retriever._embed(d) for d in documents]
+            # embeddings=[self.retriever._embed(d) for d in documents]
+            embeddings=self.retriever._embed_many(documents)
         )
 
     def prepare_chunks(self):
