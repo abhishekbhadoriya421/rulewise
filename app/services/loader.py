@@ -1,4 +1,9 @@
-from pypdf import PdfReader
+from threading import Lock
+
+import pypdfium2 as pdfium
+
+
+pdf_lock = Lock()
 
 class PDFLoader:
 
@@ -6,16 +11,14 @@ class PDFLoader:
         self.path = path
 
     def  get_pdf_pages(self):
-        reader = PdfReader(self.path)
+        pages  =[]
+        with pdf_lock:
+            pdf = pdfium.PdfDocument(self.path)
+            for i in range(len(pdf)):
+                text = pdf[i].get_textpage().get_text_range()
+                pages .append({"page":i+1,"text":text.replace("\r\n","\n")})
 
-        chunks =[]
-        for i,page in enumerate(reader.pages):
-            chunks.append({
-                'page': i+1,
-                'text': page.extract_text()
-            })
-
-        return chunks
+        return pages 
 
 
 # path = 'data/mdu-common-ordinance.pdf'

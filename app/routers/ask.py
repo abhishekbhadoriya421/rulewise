@@ -19,7 +19,9 @@ def ask(request: AskRequest):
     if "i don't know" in answer.lower():
         return {"answer": answer}
 
-    source = []
+    sources = []
     for chunk in chunks:
-        source = {"file_name":chunk['file_name'],"page":chunk["page"]}
+        item = {"file_name":chunk['file_name'],"page":chunk["page"]}
+        if item not in sources:
+            sources.append(item)
     return {"answer":answer,"question":request.question, "sources": sources}
