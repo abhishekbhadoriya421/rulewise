@@ -1,9 +1,11 @@
 export const API_URL = (import.meta.env.VITE_API_URL || 'http://localhost:8000').replace(/\/+$/, '')
 
+export type Source = { file_name: string; page: number }
+
 export type Answer = {
   answer: string
-  /** Page numbers. Optional: the backend may not send this field. */
-  sources?: number[]
+  /** Where the answer came from. May be empty or missing. */
+  sources?: Source[]
 }
 
 /** An error whose message is ready to show to the user. */

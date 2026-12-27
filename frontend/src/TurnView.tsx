@@ -1,11 +1,12 @@
 import type { ReactNode } from 'react'
+import type { Source } from './api'
 import { Logo } from './Header'
 import { useSeconds } from './useSeconds'
 
 /** One question and whatever has come back for it so far. */
 export type Turn = { id: number; question: string } & (
   | { status: 'loading' }
-  | { status: 'done'; answer: string; sources?: number[] }
+  | { status: 'done'; answer: string; sources?: Source[] }
   | { status: 'error'; message: string }
 )
 
@@ -45,6 +46,22 @@ function Reply({ className, children }: { className: string; children: ReactNode
   )
 }
 
+function Sources({ sources = [] }: { sources?: Source[] }) {
+  // Several chunks can come from the same page, so show each page once.
+  const labels = [...new Set(sources.map(({ file_name, page }) => `${file_name}, page ${page}`))]
+  if (labels.length === 0) return null
+
+  return (
+    <ul aria-label="Sources" className="mt-2.5 flex flex-wrap gap-1.5">
+      {labels.map((label) => (
+        <li key={label} className="rounded bg-marker px-2 py-0.5 text-sm font-semibold wrap-anywhere text-ink">
+          {label}
+        </li>
+      ))}
+    </ul>
+  )
+}
+
 type Props = { turn: Turn; busy: boolean; onRetry: () => void }
 
 export function TurnView({ turn, busy, onRetry }: Props) {
@@ -59,11 +76,7 @@ export function TurnView({ turn, busy, onRetry }: Props) {
       {turn.status === 'done' && (
         <Reply className={isNotFound(turn.answer) ? 'bg-quiet text-muted' : 'bg-panel'}>
           <p className="leading-relaxed wrap-anywhere whitespace-pre-wrap">{turn.answer}</p>
-          {!!turn.sources?.length && (
-            <p className="mt-2.5 w-fit rounded bg-marker px-2 py-0.5 text-sm font-semibold text-ink">
-              Source: page {turn.sources.join(', ')}
-            </p>
-          )}
+          <Sources sources={turn.sources} />
         </Reply>
       )}
 

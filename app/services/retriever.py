@@ -9,8 +9,8 @@ class Retriever:
         result = ollama.embed(model='embeddinggemma',input=text)
         return result.embeddings[0]
 
-    def search(self,text, top_k = 3, threshold = 0.6):
-        question_vector = self._embed(text)
+    def search(self,text, top_k = 3, threshold = 0.75):
+        question_vector = self._embed(f"task: search result | query: {text}")
 
         result = self.collection.query(
             query_embeddings=[question_vector],
@@ -27,7 +27,8 @@ class Retriever:
             if distance <= threshold:
                 chunks.append({
                     "text" : document,
-                    "page" : metadata["page"]
+                    "page" : metadata["page"],
+                    "file_name": metadata["file_name"]
                 })
 
         return chunks 

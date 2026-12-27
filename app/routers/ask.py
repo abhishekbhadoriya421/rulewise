@@ -14,6 +14,12 @@ def ask(request: AskRequest):
     chunks = retriever.search(question)
     if not chunks:
         return {"answer": "Information not found in the rulebook"}
+    
     answer = llm.generate(question,chunks)
-    print(answer)
-    return {"answer":answer,"question":request.question}
+    if "i don't know" in answer.lower():
+        return {"answer": answer}
+
+    source = []
+    for chunk in chunks:
+        source = {"file_name":chunk['file_name'],"page":chunk["page"]}
+    return {"answer":answer,"question":request.question, "sources": sources}

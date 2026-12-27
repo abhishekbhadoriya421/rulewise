@@ -9,7 +9,8 @@ class Ingest:
         self.pdf_reader = PDFLoader(path)
         self.file_name  = Path(path).name
         self.collection = get_collection()
-        self.retriever = Retriever(self.collection)
+        self.retriever  = Retriever(self.collection)
+        self.title      = Path(path).stem.replace("_", " ").replace("-", " ")
 
     def run(self):
         prepared_chunk = self.prepare_chunks()
@@ -20,7 +21,7 @@ class Ingest:
         for page,page_chunk in prepared_chunk.items():
             for i,text in enumerate(page_chunk):
                 ids.append(f"{self.file_name}-p{page}-c{i}")
-                documents.append(text)
+                documents.append(f"title: {self.title} | text: {text}")
                 metadatas.append({
                     'page':page,
                     'file_name':self.file_name
