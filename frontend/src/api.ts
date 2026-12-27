@@ -68,10 +68,10 @@ export async function uploadDocument(file: File) {
   const body = new FormData()
   body.append('file', file)
   try {
-    await request('/documents', { method: 'POST', body })
+    await request('/upload', { method: 'POST', body })
   } catch (error) {
     if (error instanceof ApiError && error.status === 404) {
-      throw new ApiError('This backend cannot take uploads yet. Add the POST /documents endpoint first.')
+      throw new ApiError('This backend cannot take uploads yet. Add the POST /upload endpoint first.')
     }
     throw error
   }

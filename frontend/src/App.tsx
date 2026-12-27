@@ -5,12 +5,12 @@ import { DocumentSheet } from './DocumentSheet'
 import { Header } from './Header'
 import { Landing } from './Landing'
 import { TurnView, type Turn } from './TurnView'
-import { useDocuments } from './useDocuments'
+import { useUpload } from './useUpload'
 
 export default function App() {
   const [turns, setTurns] = useState<Turn[]>([])
   const [draft, setDraft] = useState('')
-  const { documents, upload, add, refresh } = useDocuments()
+  const { documents, upload, choose, cancel, save, refresh } = useUpload()
   const nextId = useRef(1)
   // The request in progress, if any. Only one runs at a time.
   const request = useRef<AbortController | null>(null)
@@ -87,7 +87,15 @@ export default function App() {
         <Header />
         <Landing
           composer={composer}
-          sheet={<DocumentSheet documents={documents} upload={upload} onAdd={add} />}
+          sheet={
+            <DocumentSheet
+              documents={documents}
+              upload={upload}
+              onChoose={choose}
+              onCancel={cancel}
+              onSave={save}
+            />
+          }
           onPick={(question) => {
             setDraft(question)
             input.current?.focus()

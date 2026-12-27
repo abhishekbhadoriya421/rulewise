@@ -1,11 +1,13 @@
 from app.services.loader import PDFLoader
 from app.db import get_collection
 from app.services.retriever import Retriever
+from pathlib  import Path
 
 class Ingest:
     
     def __init__(self,path):
         self.pdf_reader = PDFLoader(path)
+        self.file_name  = Path(path).name
         self.collection = get_collection()
         self.retriever = Retriever(self.collection)
 
@@ -17,10 +19,11 @@ class Ingest:
         metadatas =[]
         for page,page_chunk in prepared_chunk.items():
             for i,text in enumerate(page_chunk):
-                ids.append(f"p{page}-c{i}")
+                ids.append(f"{self.file_name}-p{page}-c{i}")
                 documents.append(text)
                 metadatas.append({
-                    'page':page
+                    'page':page,
+                    'file_name':self.file_name
                 })
 
         self.collection.upsert(
@@ -29,9 +32,6 @@ class Ingest:
             documents=documents,
             embeddings=[self.retriever._embed(d) for d in documents]
         )
-        
-        print("Total chunks:", self.collection.count())
-
 
     def prepare_chunks(self):
         pages = self.pdf_reader.get_pdf_pages()
@@ -54,4 +54,5 @@ class Ingest:
 
 
 if __name__ == "__main__":
-    Ingest("data/mdu-common-ordinance.pdf").run()
+    for pdf in Path("data").glob("*.pdf"):
+        Ingest(pdf).run()

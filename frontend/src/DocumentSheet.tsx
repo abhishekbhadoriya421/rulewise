@@ -1,15 +1,17 @@
 import { useRef, useState, type DragEvent } from 'react'
-import type { Upload } from './useDocuments'
+import type { Upload } from './useUpload'
 import { useSeconds } from './useSeconds'
 
 type Props = {
   documents: string[] | null
   upload: Upload
-  onAdd: (file: File) => void
+  onChoose: (file: File) => void
+  onCancel: () => void
+  onSave: (file: File) => void
 }
 
 /** A sheet of paper that takes a PDF and lists the saved ones. */
-export function DocumentSheet({ documents, upload, onAdd }: Props) {
+export function DocumentSheet({ documents, upload, onChoose, onCancel, onSave }: Props) {
   const input = useRef<HTMLInputElement>(null)
   const [dragging, setDragging] = useState(false)
   const uploading = upload.status === 'uploading'
@@ -18,7 +20,7 @@ export function DocumentSheet({ documents, upload, onAdd }: Props) {
     event.preventDefault()
     setDragging(false)
     const file = event.dataTransfer.files[0]
-    if (file && !uploading) onAdd(file)
+    if (file && !uploading) onChoose(file)
   }
 
   return (
@@ -46,6 +48,28 @@ export function DocumentSheet({ documents, upload, onAdd }: Props) {
         >
           {uploading ? (
             <Uploading name={upload.name} />
+          ) : upload.status === 'chosen' ? (
+            <>
+              <p className="font-semibold wrap-anywhere">{upload.file.name}</p>
+              <p className="mt-0.5 text-sm text-muted">{formatSize(upload.file.size)}, not saved yet</p>
+              <div className="mt-3 flex justify-center gap-2">
+                <button
+                  type="button"
+                  autoFocus
+                  onClick={() => onSave(upload.file)}
+                  className="h-11 rounded-full bg-brand px-7 font-bold text-white hover:bg-brand-dark"
+                >
+                  Save
+                </button>
+                <button
+                  type="button"
+                  onClick={onCancel}
+                  className="h-11 rounded-full px-5 font-bold text-brand-dark hover:bg-on-brand"
+                >
+                  Cancel
+                </button>
+              </div>
+            </>
           ) : (
             <>
               <button
@@ -63,7 +87,7 @@ export function DocumentSheet({ documents, upload, onAdd }: Props) {
                 >
                   <path d="M10 13V3.5M6 7l4-4 4 4M3.5 12.5v4h13v-4" />
                 </svg>
-                Upload a PDF
+                Choose a PDF
               </button>
               <p className="mt-2 hidden text-sm text-muted md:block">or drop it here</p>
             </>
@@ -77,24 +101,19 @@ export function DocumentSheet({ documents, upload, onAdd }: Props) {
               const file = event.target.files?.[0]
               // Cleared so that choosing the same file again still counts as a change.
               event.target.value = ''
-              if (file) onAdd(file)
+              if (file) onChoose(file)
             }}
           />
         </div>
 
         <div role="status">
-          {upload.status === 'saved' && (
-            <p className="mt-3 text-sm font-semibold wrap-anywhere text-[#12703f]">
-              {upload.name} is saved. Ask a question about it.
-            </p>
-          )}
           {upload.status === 'error' && (
             <div className="mt-3 rounded-xl bg-[#fff1ee] p-3 text-sm text-[#7d2114]">
               <p className="wrap-anywhere">{upload.message}</p>
               {upload.file && (
                 <button
                   type="button"
-                  onClick={() => onAdd(upload.file!)}
+                  onClick={() => onSave(upload.file!)}
                   className="mt-1 min-h-11 font-bold underline underline-offset-2"
                 >
                   Retry
@@ -131,6 +150,11 @@ export function DocumentSheet({ documents, upload, onAdd }: Props) {
       </div>
     </section>
   )
+}
+
+function formatSize(bytes: number) {
+  const mb = bytes / 1024 / 1024
+  return mb >= 1 ? `${mb.toFixed(1)} MB` : `${Math.max(1, Math.round(bytes / 1024))} KB`
 }
 
 function Uploading({ name }: { name: string }) {

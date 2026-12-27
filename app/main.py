@@ -1,5 +1,5 @@
 from fastapi import FastAPI
-from app.routers import ask
+from app.routers import ask,upload
 from fastapi.middleware.cors import CORSMiddleware
 app = FastAPI()
 
@@ -12,7 +12,7 @@ app.add_middleware(
 )
 
 app.include_router(ask.router)
-
+app.include_router(upload.router)
 @app.get("/")
 def home():
     return {"message":"RuleWise is running"}
