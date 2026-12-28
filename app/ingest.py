@@ -2,6 +2,7 @@ from app.services.loader import PDFLoader
 from app.db import get_collection
 from app.services.retriever import Retriever
 from pathlib  import Path
+from langchain_text_splitters import RecursiveCharacterTextSplitter
 
 class Ingest:
     
@@ -11,6 +12,12 @@ class Ingest:
         self.collection = get_collection()
         self.retriever  = Retriever(self.collection)
         self.title      = Path(path).stem.replace("_", " ").replace("-", " ")
+        self.splitter   = RecursiveCharacterTextSplitter(
+            chunk_size = 500,
+            chunk_overlap = 100,
+            separators=[r"\n(?=\d{1,2}\. )", "\n\n", "\n", " ", ""],
+            is_separator_regex=True
+            )
 
     def run(self):
         prepared_chunk = self.prepare_chunks()
@@ -31,7 +38,6 @@ class Ingest:
             ids=ids,
             metadatas=metadatas,
             documents=documents,
-            # embeddings=[self.retriever._embed(d) for d in documents]
             embeddings=self.retriever._embed_many(documents)
         )
 
@@ -40,19 +46,9 @@ class Ingest:
 
         chunks = {}
         for page in pages:
-            chunks[page['page']] = self.chunk_text(page['text'])
+            chunks[page['page']] = self.splitter.split_text(page['text'])
         return chunks
         
-
-    
-    def chunk_text(self,text, size=500, overlap=100):
-        chunks = []
-        start = 0
-        while start < len(text):
-            chunks.append(text[start:start+size])
-            start = start + size - overlap
-            
-        return chunks
 
 
 if __name__ == "__main__":

@@ -8,6 +8,9 @@ class LLM:
                     Answer the question using only the context below. 
                     If the answer is not in the context, say "I don't know".
                     Keep the answer short, but include every condition and number.
+                    Copy numbers exactly as written in the context.
+                    Use only the part of the context that matches the question.
+                    Give one clear answer and do not contradict yourself.
                     Context: {context}
                     Question: {question}
                 """
@@ -20,6 +23,7 @@ class LLM:
                     "content": prompt
                 }
             ],
+            options={"temperature": 0}
         )
 
         return response.message.content
