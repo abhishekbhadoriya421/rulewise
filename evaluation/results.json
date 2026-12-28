@@ -1,0 +1,1342 @@
+[
+  {
+    "id": 1,
+    "question": "What does clause 14 say?",
+    "correct_answer": "Grace marks are allowed as per University rules.",
+    "file_name": "mdu-common-ordinance.pdf",
+    "page": 3,
+    "right_chunks": [
+      "mdu-common-ordinance.pdf-p3-c6"
+    ],
+    "vector_rank": 1,
+    "vector_returned": 42,
+    "bm25_rank": 1,
+    "fetched_count": 4,
+    "in_fetched_10": true,
+    "rerank_position": 2,
+    "in_final_3": true,
+    "final_3": [
+      "mdu-common-ordinance.pdf-p3-c1",
+      "mdu-common-ordinance.pdf-p3-c6",
+      "mdu-common-ordinance.pdf-p4-c5"
+    ],
+    "hybrid_final_3": [
+      "mdu-common-ordinance.pdf-p3-c1",
+      "mdu-common-ordinance.pdf-p4-c5",
+      "mdu-common-ordinance.pdf-p3-c6"
+    ],
+    "in_hybrid_final_3": true,
+    "app_answer": "Clause 14 says that grace marks will be allowed as per University rules.",
+    "right_chunk_distance": 0.665,
+    "in_final_3_without_distance_limit": null,
+    "no_limit_final_3": [],
+    "hybrid_answer": null
+  },
+  {
+    "id": 2,
+    "question": "What does clause 12 say?",
+    "correct_answer": "Internal assessment and viva-voce marks of a failed candidate are carried forward to the next examination.",
+    "file_name": "mdu-common-ordinance.pdf",
+    "page": 3,
+    "right_chunks": [
+      "mdu-common-ordinance.pdf-p3-c5"
+    ],
+    "vector_rank": 1,
+    "vector_returned": 42,
+    "bm25_rank": 1,
+    "fetched_count": 3,
+    "in_fetched_10": true,
+    "rerank_position": 3,
+    "in_final_3": true,
+    "final_3": [
+      "mdu-common-ordinance.pdf-p3-c1",
+      "mdu-common-ordinance.pdf-p4-c5",
+      "mdu-common-ordinance.pdf-p3-c5"
+    ],
+    "hybrid_final_3": [
+      "mdu-common-ordinance.pdf-p3-c1",
+      "mdu-common-ordinance.pdf-p3-c3",
+      "mdu-common-ordinance.pdf-p4-c5"
+    ],
+    "in_hybrid_final_3": false,
+    "app_answer": "Clause 12 says that internal assessment awards and viva-voce awards of a candidate who fails in any semester examination shall be carried forward to the next examination.",
+    "right_chunk_distance": 0.691,
+    "in_final_3_without_distance_limit": null,
+    "no_limit_final_3": [],
+    "hybrid_answer": null
+  },
+  {
+    "id": 3,
+    "question": "What does clause 13 say?",
+    "correct_answer": "Results are declared as early as possible; a higher semester result is provisional if the lower semester is not cleared.",
+    "file_name": "mdu-common-ordinance.pdf",
+    "page": 3,
+    "right_chunks": [
+      "mdu-common-ordinance.pdf-p3-c6"
+    ],
+    "vector_rank": 4,
+    "vector_returned": 42,
+    "bm25_rank": null,
+    "fetched_count": 4,
+    "in_fetched_10": true,
+    "rerank_position": 4,
+    "in_final_3": false,
+    "final_3": [
+      "mdu-common-ordinance.pdf-p3-c1",
+      "mdu-common-ordinance.pdf-p4-c5",
+      "mdu-common-ordinance.pdf-p3-c5"
+    ],
+    "hybrid_final_3": [
+      "mdu-common-ordinance.pdf-p3-c1",
+      "mdu-common-ordinance.pdf-p4-c5",
+      "mdu-common-ordinance.pdf-p3-c5"
+    ],
+    "in_hybrid_final_3": false,
+    "app_answer": "Clause 13 says that soon after the termination of the examination, the Controller of Examinations shall declare the result as early as possible.",
+    "right_chunk_distance": 0.75,
+    "in_final_3_without_distance_limit": null,
+    "no_limit_final_3": [],
+    "hybrid_answer": null
+  },
+  {
+    "id": 4,
+    "question": "What does clause 10 say?",
+    "correct_answer": "The University prescribes the examination fee for each semester.",
+    "file_name": "mdu-common-ordinance.pdf",
+    "page": 3,
+    "right_chunks": [
+      "mdu-common-ordinance.pdf-p3-c1"
+    ],
+    "vector_rank": 1,
+    "vector_returned": 42,
+    "bm25_rank": 2,
+    "fetched_count": 10,
+    "in_fetched_10": true,
+    "rerank_position": 1,
+    "in_final_3": true,
+    "final_3": [
+      "mdu-common-ordinance.pdf-p3-c1",
+      "mdu-common-ordinance.pdf-p3-c3",
+      "mdu-common-ordinance.pdf-p1-c2"
+    ],
+    "hybrid_final_3": [
+      "mdu-common-ordinance.pdf-p3-c1",
+      "mdu-common-ordinance.pdf-p3-c0",
+      "mdu-common-ordinance.pdf-p3-c3"
+    ],
+    "in_hybrid_final_3": true,
+    "app_answer": "Clause 10 says the examination fee to be paid by the candidate for each semester shall be prescribed by the University from time to time.",
+    "right_chunk_distance": 0.638,
+    "in_final_3_without_distance_limit": null,
+    "no_limit_final_3": [],
+    "hybrid_answer": null
+  },
+  {
+    "id": 5,
+    "question": "What does clause 17 say?",
+    "correct_answer": "Training, field and project reports must reach the office within 20 days after the theory exams start.",
+    "file_name": "mdu-common-ordinance.pdf",
+    "page": 4,
+    "right_chunks": [
+      "mdu-common-ordinance.pdf-p4-c6"
+    ],
+    "vector_rank": 1,
+    "vector_returned": 42,
+    "bm25_rank": 2,
+    "fetched_count": 6,
+    "in_fetched_10": true,
+    "rerank_position": 4,
+    "in_final_3": false,
+    "final_3": [
+      "mdu-common-ordinance.pdf-p4-c5",
+      "mdu-common-ordinance.pdf-p3-c1",
+      "mdu-common-ordinance.pdf-p3-c3"
+    ],
+    "hybrid_final_3": [
+      "mdu-common-ordinance.pdf-p4-c5",
+      "mdu-common-ordinance.pdf-p3-c1",
+      "mdu-common-ordinance.pdf-p3-c3"
+    ],
+    "in_hybrid_final_3": false,
+    "app_answer": "I don't know",
+    "right_chunk_distance": 0.648,
+    "in_final_3_without_distance_limit": null,
+    "no_limit_final_3": [],
+    "hybrid_answer": null
+  },
+  {
+    "id": 6,
+    "question": "What does clause 6 say?",
+    "correct_answer": "The department keeps internal assessment records for up to three months after the results are declared.",
+    "file_name": "mdu-common-ordinance.pdf",
+    "page": 2,
+    "right_chunks": [
+      "mdu-common-ordinance.pdf-p2-c2"
+    ],
+    "vector_rank": 1,
+    "vector_returned": 42,
+    "bm25_rank": 1,
+    "fetched_count": 8,
+    "in_fetched_10": true,
+    "rerank_position": 3,
+    "in_final_3": true,
+    "final_3": [
+      "mdu-common-ordinance.pdf-p3-c3",
+      "mdu-common-ordinance.pdf-p3-c1",
+      "mdu-common-ordinance.pdf-p2-c2"
+    ],
+    "hybrid_final_3": [
+      "mdu-common-ordinance.pdf-p3-c3",
+      "mdu-common-ordinance.pdf-p3-c1",
+      "mdu-common-ordinance.pdf-p2-c2"
+    ],
+    "in_hybrid_final_3": true,
+    "app_answer": "Clause 6 says that the Head of the Department/Principal will preserve the records of internal assessment awards for up to three months from the date of declaration of semester exam results, for possible university inspection.",
+    "right_chunk_distance": 0.718,
+    "in_final_3_without_distance_limit": null,
+    "no_limit_final_3": [],
+    "hybrid_answer": null
+  },
+  {
+    "id": 7,
+    "question": "What does clause 8 say?",
+    "correct_answer": "The medium of instruction and examination is English, with English and Hindi for the B.A./B.Sc./B.Com. B.Ed. programme.",
+    "file_name": "mdu-common-ordinance.pdf",
+    "page": 2,
+    "right_chunks": [
+      "mdu-common-ordinance.pdf-p2-c5"
+    ],
+    "vector_rank": 12,
+    "vector_returned": 42,
+    "bm25_rank": 3,
+    "fetched_count": 1,
+    "in_fetched_10": false,
+    "rerank_position": null,
+    "in_final_3": false,
+    "final_3": [
+      "mdu-common-ordinance.pdf-p1-c1"
+    ],
+    "hybrid_final_3": [
+      "mdu-common-ordinance.pdf-p3-c3",
+      "mdu-common-ordinance.pdf-p3-c1",
+      "mdu-common-ordinance.pdf-p4-c5"
+    ],
+    "in_hybrid_final_3": false,
+    "app_answer": "I don't know.",
+    "right_chunk_distance": 0.793,
+    "in_final_3_without_distance_limit": false,
+    "no_limit_final_3": [
+      "mdu-common-ordinance.pdf-p3-c1",
+      "mdu-common-ordinance.pdf-p3-c3",
+      "mdu-common-ordinance.pdf-p4-c5"
+    ],
+    "hybrid_answer": "I don't know."
+  },
+  {
+    "id": 8,
+    "question": "What does clause 2 say?",
+    "correct_answer": "The Controller of Examinations notifies the examination schedule, including the dates for exam forms with and without late fee.",
+    "file_name": "mdu-common-ordinance.pdf",
+    "page": 1,
+    "right_chunks": [
+      "mdu-common-ordinance.pdf-p1-c2"
+    ],
+    "vector_rank": 9,
+    "vector_returned": 42,
+    "bm25_rank": 2,
+    "fetched_count": 9,
+    "in_fetched_10": true,
+    "rerank_position": 4,
+    "in_final_3": false,
+    "final_3": [
+      "mdu-common-ordinance.pdf-p3-c3",
+      "mdu-common-ordinance.pdf-p3-c1",
+      "mdu-common-ordinance.pdf-p4-c5"
+    ],
+    "hybrid_final_3": [
+      "mdu-common-ordinance.pdf-p3-c1",
+      "mdu-common-ordinance.pdf-p3-c3",
+      "mdu-common-ordinance.pdf-p3-c0"
+    ],
+    "in_hybrid_final_3": false,
+    "app_answer": "I don't know.",
+    "right_chunk_distance": 0.75,
+    "in_final_3_without_distance_limit": null,
+    "no_limit_final_3": [],
+    "hybrid_answer": null
+  },
+  {
+    "id": 9,
+    "question": "What does clause 11(ii) say?",
+    "correct_answer": "Promotion to the 3rd semester needs at least 50% of the 1st semester papers; the 5th needs all 1st semester papers.",
+    "file_name": "mdu-common-ordinance.pdf",
+    "page": 3,
+    "right_chunks": [
+      "mdu-common-ordinance.pdf-p3-c3"
+    ],
+    "vector_rank": 14,
+    "vector_returned": 42,
+    "bm25_rank": 4,
+    "fetched_count": 2,
+    "in_fetched_10": false,
+    "rerank_position": null,
+    "in_final_3": false,
+    "final_3": [
+      "mdu-common-ordinance.pdf-p3-c1",
+      "mdu-common-ordinance.pdf-p4-c5"
+    ],
+    "hybrid_final_3": [
+      "mdu-common-ordinance.pdf-p3-c0",
+      "mdu-common-ordinance.pdf-p3-c1",
+      "mdu-common-ordinance.pdf-p4-c2"
+    ],
+    "in_hybrid_final_3": false,
+    "app_answer": "I don't know.",
+    "right_chunk_distance": 0.805,
+    "in_final_3_without_distance_limit": false,
+    "no_limit_final_3": [
+      "mdu-common-ordinance.pdf-p3-c1",
+      "mdu-common-ordinance.pdf-p4-c2",
+      "mdu-common-ordinance.pdf-p4-c5"
+    ],
+    "hybrid_answer": "Clause 11(ii) says that a candidate who is permitted to migrate from any other university will have only the marks obtained in this university considered, which will be increased proportionately."
+  },
+  {
+    "id": 10,
+    "question": "What are the pass marks for B.Pharmacy practicals?",
+    "correct_answer": "50% (for other courses it is 40%).",
+    "file_name": "mdu-common-ordinance.pdf",
+    "page": 3,
+    "right_chunks": [
+      "mdu-common-ordinance.pdf-p3-c0"
+    ],
+    "vector_rank": 1,
+    "vector_returned": 42,
+    "bm25_rank": 2,
+    "fetched_count": 10,
+    "in_fetched_10": true,
+    "rerank_position": 6,
+    "in_final_3": false,
+    "final_3": [
+      "mdu-common-ordinance.pdf-p1-c3",
+      "mdu-common-ordinance.pdf-p3-c2",
+      "mdu-common-ordinance.pdf-p1-c4"
+    ],
+    "hybrid_final_3": [
+      "mdu-common-ordinance.pdf-p1-c3",
+      "mdu-common-ordinance.pdf-p3-c2",
+      "mdu-common-ordinance.pdf-p1-c4"
+    ],
+    "in_hybrid_final_3": false,
+    "app_answer": "The pass marks for B.Pharmacy practicals are 50%.",
+    "right_chunk_distance": 0.407,
+    "in_final_3_without_distance_limit": null,
+    "no_limit_final_3": [],
+    "hybrid_answer": null
+  },
+  {
+    "id": 11,
+    "question": "Who can condone the delay in sending internal assessment marks?",
+    "correct_answer": "The Vice-Chancellor, with late fee.",
+    "file_name": "mdu-common-ordinance.pdf",
+    "page": 2,
+    "right_chunks": [
+      "mdu-common-ordinance.pdf-p2-c2"
+    ],
+    "vector_rank": 1,
+    "vector_returned": 42,
+    "bm25_rank": 2,
+    "fetched_count": 10,
+    "in_fetched_10": true,
+    "rerank_position": 1,
+    "in_final_3": true,
+    "final_3": [
+      "mdu-common-ordinance.pdf-p2-c2",
+      "mdu-common-ordinance.pdf-p2-c1",
+      "mdu-common-ordinance.pdf-p2-c0"
+    ],
+    "hybrid_final_3": [
+      "mdu-common-ordinance.pdf-p2-c2",
+      "mdu-common-ordinance.pdf-p2-c1",
+      "mdu-common-ordinance.pdf-p2-c0"
+    ],
+    "in_hybrid_final_3": true,
+    "app_answer": "The Vice-Chancellor can condone the delay in sending internal assessment marks.",
+    "right_chunk_distance": 0.466,
+    "in_final_3_without_distance_limit": null,
+    "no_limit_final_3": [],
+    "hybrid_answer": null
+  },
+  {
+    "id": 12,
+    "question": "Can Open School students take admission in B.Pharmacy?",
+    "correct_answer": "No.",
+    "file_name": "mdu-common-ordinance.pdf",
+    "page": 1,
+    "right_chunks": [
+      "mdu-common-ordinance.pdf-p1-c3"
+    ],
+    "vector_rank": 1,
+    "vector_returned": 42,
+    "bm25_rank": 1,
+    "fetched_count": 10,
+    "in_fetched_10": true,
+    "rerank_position": 1,
+    "in_final_3": true,
+    "final_3": [
+      "mdu-common-ordinance.pdf-p1-c3",
+      "mdu-common-ordinance.pdf-p4-c6",
+      "mdu-common-ordinance.pdf-p1-c4"
+    ],
+    "hybrid_final_3": [
+      "mdu-common-ordinance.pdf-p1-c3",
+      "mdu-common-ordinance.pdf-p4-c6",
+      "mdu-common-ordinance.pdf-p1-c4"
+    ],
+    "in_hybrid_final_3": true,
+    "app_answer": "No, Open School students who have passed 10+2 examination are not eligible for admission to the B.Pharmacy course.",
+    "right_chunk_distance": 0.383,
+    "in_final_3_without_distance_limit": null,
+    "no_limit_final_3": [],
+    "hybrid_answer": null
+  },
+  {
+    "id": 13,
+    "question": "What percentage is needed in the House Examination for B.A. B.Ed.?",
+    "correct_answer": "At least 25% in the aggregate of all subjects.",
+    "file_name": "mdu-common-ordinance.pdf",
+    "page": 2,
+    "right_chunks": [
+      "mdu-common-ordinance.pdf-p2-c4"
+    ],
+    "vector_rank": 2,
+    "vector_returned": 42,
+    "bm25_rank": 2,
+    "fetched_count": 10,
+    "in_fetched_10": true,
+    "rerank_position": 3,
+    "in_final_3": true,
+    "final_3": [
+      "mdu-common-ordinance.pdf-p2-c5",
+      "mdu-common-ordinance.pdf-p4-c4",
+      "mdu-common-ordinance.pdf-p2-c4"
+    ],
+    "hybrid_final_3": [
+      "mdu-common-ordinance.pdf-p2-c5",
+      "mdu-common-ordinance.pdf-p4-c4",
+      "mdu-common-ordinance.pdf-p2-c4"
+    ],
+    "in_hybrid_final_3": true,
+    "app_answer": "At least 25% marks in the aggregate of all the subjects calculated on the basis of result of the House Examination.",
+    "right_chunk_distance": 0.498,
+    "in_final_3_without_distance_limit": null,
+    "no_limit_final_3": [],
+    "hybrid_answer": null
+  },
+  {
+    "id": 14,
+    "question": "What does clause 3 say?",
+    "correct_answer": "Eligibility for admission: 10+2 from the Board of School Education, Bhiwani or an equivalent exam recognised by the University (Open School candidates are not eligible for B.Pharmacy).",
+    "file_name": "mdu-common-ordinance.pdf",
+    "page": 1,
+    "right_chunks": [
+      "mdu-common-ordinance.pdf-p1-c2"
+    ],
+    "vector_rank": 22,
+    "vector_returned": 42,
+    "bm25_rank": 6,
+    "fetched_count": 1,
+    "in_fetched_10": false,
+    "rerank_position": null,
+    "in_final_3": false,
+    "final_3": [
+      "mdu-common-ordinance.pdf-p3-c3"
+    ],
+    "hybrid_final_3": [
+      "mdu-common-ordinance.pdf-p3-c0",
+      "mdu-common-ordinance.pdf-p3-c1",
+      "mdu-common-ordinance.pdf-p3-c3"
+    ],
+    "in_hybrid_final_3": false,
+    "app_answer": "I don't know.",
+    "right_chunk_distance": 0.809,
+    "in_final_3_without_distance_limit": false,
+    "no_limit_final_3": [
+      "mdu-common-ordinance.pdf-p3-c1",
+      "mdu-common-ordinance.pdf-p3-c3",
+      "mdu-common-ordinance.pdf-p4-c5"
+    ],
+    "hybrid_answer": "I don't know."
+  },
+  {
+    "id": 15,
+    "question": "What does clause 4 say?",
+    "correct_answer": "Every candidate is examined in the subjects laid down in the syllabus and scheme set by the Academic Council; fail/re-appear candidates follow the syllabus of regular students.",
+    "file_name": "mdu-common-ordinance.pdf",
+    "page": 1,
+    "right_chunks": [
+      "mdu-common-ordinance.pdf-p1-c6"
+    ],
+    "vector_rank": 18,
+    "vector_returned": 42,
+    "bm25_rank": 8,
+    "fetched_count": 4,
+    "in_fetched_10": false,
+    "rerank_position": null,
+    "in_final_3": false,
+    "final_3": [
+      "mdu-common-ordinance.pdf-p3-c1",
+      "mdu-common-ordinance.pdf-p1-c0",
+      "mdu-common-ordinance.pdf-p2-c5"
+    ],
+    "hybrid_final_3": [
+      "mdu-common-ordinance.pdf-p3-c0",
+      "mdu-common-ordinance.pdf-p3-c1",
+      "mdu-common-ordinance.pdf-p3-c3"
+    ],
+    "in_hybrid_final_3": false,
+    "app_answer": "I don't know.",
+    "right_chunk_distance": 0.786,
+    "in_final_3_without_distance_limit": false,
+    "no_limit_final_3": [
+      "mdu-common-ordinance.pdf-p3-c1",
+      "mdu-common-ordinance.pdf-p3-c3",
+      "mdu-common-ordinance.pdf-p1-c0"
+    ],
+    "hybrid_answer": "I don't know."
+  },
+  {
+    "id": 16,
+    "question": "What does clause 5 say?",
+    "correct_answer": "Internal assessment is awarded as per the Scheme of examination of the concerned course.",
+    "file_name": "mdu-common-ordinance.pdf",
+    "page": 1,
+    "right_chunks": [
+      "mdu-common-ordinance.pdf-p1-c7"
+    ],
+    "vector_rank": 1,
+    "vector_returned": 42,
+    "bm25_rank": 2,
+    "fetched_count": 4,
+    "in_fetched_10": true,
+    "rerank_position": 2,
+    "in_final_3": true,
+    "final_3": [
+      "mdu-common-ordinance.pdf-p3-c3",
+      "mdu-common-ordinance.pdf-p1-c7",
+      "mdu-common-ordinance.pdf-p3-c1"
+    ],
+    "hybrid_final_3": [
+      "mdu-common-ordinance.pdf-p3-c3",
+      "mdu-common-ordinance.pdf-p1-c7",
+      "mdu-common-ordinance.pdf-p3-c1"
+    ],
+    "in_hybrid_final_3": true,
+    "app_answer": "Clause 5 says that internal assessment shall be awarded as per the provisions in the Scheme of examination of the concerned course.",
+    "right_chunk_distance": 0.653,
+    "in_final_3_without_distance_limit": null,
+    "no_limit_final_3": [],
+    "hybrid_answer": null
+  },
+  {
+    "id": 17,
+    "question": "What does clause 7 say?",
+    "correct_answer": "Conditions to appear in the exam: good character, on the rolls during the semester, at least 75% attendance (up to 20% relaxation), and 25% in House Examination for the B.Ed. integrated programmes.",
+    "file_name": "mdu-common-ordinance.pdf",
+    "page": 2,
+    "right_chunks": [
+      "mdu-common-ordinance.pdf-p2-c3"
+    ],
+    "vector_rank": 2,
+    "vector_returned": 42,
+    "bm25_rank": 3,
+    "fetched_count": 10,
+    "in_fetched_10": true,
+    "rerank_position": 3,
+    "in_final_3": true,
+    "final_3": [
+      "mdu-common-ordinance.pdf-p3-c3",
+      "mdu-common-ordinance.pdf-p3-c1",
+      "mdu-common-ordinance.pdf-p2-c3"
+    ],
+    "hybrid_final_3": [
+      "mdu-common-ordinance.pdf-p3-c3",
+      "mdu-common-ordinance.pdf-p3-c1",
+      "mdu-common-ordinance.pdf-p2-c3"
+    ],
+    "in_hybrid_final_3": true,
+    "app_answer": "Clause 7 says a candidate must bear a good character, be on the rolls of the department/college/institution, and attend at least 75% of lectures, with up to 20% relaxation allowed under specific grounds like self-illness or illness.",
+    "right_chunk_distance": 0.687,
+    "in_final_3_without_distance_limit": null,
+    "no_limit_final_3": [],
+    "hybrid_answer": null
+  },
+  {
+    "id": 18,
+    "question": "What does clause 9 say?",
+    "correct_answer": "Minimum pass marks each semester: 40% in each theory paper, 40% in each practical/viva/project, 40% in aggregate (50% for B.Pharmacy).",
+    "file_name": "mdu-common-ordinance.pdf",
+    "page": 2,
+    "right_chunks": [
+      "mdu-common-ordinance.pdf-p2-c6"
+    ],
+    "vector_rank": 20,
+    "vector_returned": 42,
+    "bm25_rank": null,
+    "fetched_count": 9,
+    "in_fetched_10": false,
+    "rerank_position": null,
+    "in_final_3": false,
+    "final_3": [
+      "mdu-common-ordinance.pdf-p3-c3",
+      "mdu-common-ordinance.pdf-p3-c1",
+      "mdu-common-ordinance.pdf-p4-c5"
+    ],
+    "hybrid_final_3": [
+      "mdu-common-ordinance.pdf-p3-c3",
+      "mdu-common-ordinance.pdf-p3-c1",
+      "mdu-common-ordinance.pdf-p4-c5"
+    ],
+    "in_hybrid_final_3": false,
+    "app_answer": "I don't know.",
+    "right_chunk_distance": 0.791,
+    "in_final_3_without_distance_limit": false,
+    "no_limit_final_3": [
+      "mdu-common-ordinance.pdf-p3-c3",
+      "mdu-common-ordinance.pdf-p3-c1",
+      "mdu-common-ordinance.pdf-p4-c5"
+    ],
+    "hybrid_answer": "I don't know."
+  },
+  {
+    "id": 19,
+    "question": "What does clause 15 say?",
+    "correct_answer": "Successful candidates are placed in three divisions on aggregate marks of all eight semesters: 60% or more First, 50% to below 60% Second, below 50% Third.",
+    "file_name": "mdu-common-ordinance.pdf",
+    "page": 4,
+    "right_chunks": [
+      "mdu-common-ordinance.pdf-p4-c0"
+    ],
+    "vector_rank": 11,
+    "vector_returned": 42,
+    "bm25_rank": 1,
+    "fetched_count": 4,
+    "in_fetched_10": false,
+    "rerank_position": null,
+    "in_final_3": false,
+    "final_3": [
+      "mdu-common-ordinance.pdf-p3-c1",
+      "mdu-common-ordinance.pdf-p4-c5",
+      "mdu-common-ordinance.pdf-p3-c5"
+    ],
+    "hybrid_final_3": [
+      "mdu-common-ordinance.pdf-p3-c1",
+      "mdu-common-ordinance.pdf-p4-c5",
+      "mdu-common-ordinance.pdf-p3-c3"
+    ],
+    "in_hybrid_final_3": false,
+    "app_answer": "I don't know.",
+    "right_chunk_distance": 0.792,
+    "in_final_3_without_distance_limit": false,
+    "no_limit_final_3": [
+      "mdu-common-ordinance.pdf-p3-c1",
+      "mdu-common-ordinance.pdf-p4-c5",
+      "mdu-common-ordinance.pdf-p3-c3"
+    ],
+    "hybrid_answer": "I don't know."
+  },
+  {
+    "id": 20,
+    "question": "What does clause 16 say?",
+    "correct_answer": "After passing a semester exam, a candidate may appear once for improvement in one or more theory papers within the period in clause 11(i); only higher marks count. Not available for B.Pharmacy.",
+    "file_name": "mdu-common-ordinance.pdf",
+    "page": 4,
+    "right_chunks": [
+      "mdu-common-ordinance.pdf-p4-c5"
+    ],
+    "vector_rank": 1,
+    "vector_returned": 42,
+    "bm25_rank": 1,
+    "fetched_count": 2,
+    "in_fetched_10": true,
+    "rerank_position": 1,
+    "in_final_3": true,
+    "final_3": [
+      "mdu-common-ordinance.pdf-p4-c5",
+      "mdu-common-ordinance.pdf-p3-c1"
+    ],
+    "hybrid_final_3": [
+      "mdu-common-ordinance.pdf-p4-c5",
+      "mdu-common-ordinance.pdf-p3-c1",
+      "mdu-common-ordinance.pdf-p3-c0"
+    ],
+    "in_hybrid_final_3": true,
+    "app_answer": "Clause 16 says that after passing each semester examination, a candidate can appear for improvement of result in one or more theory papers only once within the period prescribed in Clause-11(i). Only improved marks (higher score) will be taken into account, and the candidate must appear according to the current syllabus.",
+    "right_chunk_distance": 0.679,
+    "in_final_3_without_distance_limit": null,
+    "no_limit_final_3": [],
+    "hybrid_answer": null
+  },
+  {
+    "id": 21,
+    "question": "What does clause 11(iii) say?",
+    "correct_answer": "A B.A./B.Sc./B.Com. B.Ed. candidate who fails or does not complete the school internship, but passes everything else, must repeat the complete internship in the next academic session.",
+    "file_name": "mdu-common-ordinance.pdf",
+    "page": 3,
+    "right_chunks": [
+      "mdu-common-ordinance.pdf-p3-c4"
+    ],
+    "vector_rank": 7,
+    "vector_returned": 42,
+    "bm25_rank": null,
+    "fetched_count": 2,
+    "in_fetched_10": false,
+    "rerank_position": null,
+    "in_final_3": false,
+    "final_3": [
+      "mdu-common-ordinance.pdf-p3-c1",
+      "mdu-common-ordinance.pdf-p4-c5"
+    ],
+    "hybrid_final_3": [
+      "mdu-common-ordinance.pdf-p3-c0",
+      "mdu-common-ordinance.pdf-p3-c3",
+      "mdu-common-ordinance.pdf-p3-c1"
+    ],
+    "in_hybrid_final_3": false,
+    "app_answer": "I don't know.",
+    "right_chunk_distance": 0.782,
+    "in_final_3_without_distance_limit": false,
+    "no_limit_final_3": [
+      "mdu-common-ordinance.pdf-p3-c3",
+      "mdu-common-ordinance.pdf-p3-c1",
+      "mdu-common-ordinance.pdf-p4-c5"
+    ],
+    "hybrid_answer": "I don't know"
+  },
+  {
+    "id": 22,
+    "question": "How much late fee is charged for late internal assessment marks?",
+    "correct_answer": "Rs. 25 per candidate per subject, charged from the department/college.",
+    "file_name": "mdu-common-ordinance.pdf",
+    "page": 2,
+    "right_chunks": [
+      "mdu-common-ordinance.pdf-p2-c1"
+    ],
+    "vector_rank": 1,
+    "vector_returned": 42,
+    "bm25_rank": 1,
+    "fetched_count": 10,
+    "in_fetched_10": true,
+    "rerank_position": 1,
+    "in_final_3": true,
+    "final_3": [
+      "mdu-common-ordinance.pdf-p2-c1",
+      "mdu-common-ordinance.pdf-p2-c2",
+      "mdu-common-ordinance.pdf-p2-c0"
+    ],
+    "hybrid_final_3": [
+      "mdu-common-ordinance.pdf-p2-c1",
+      "mdu-common-ordinance.pdf-p2-c2",
+      "mdu-common-ordinance.pdf-p2-c0"
+    ],
+    "in_hybrid_final_3": true,
+    "app_answer": "A late fee of Rs.25 per candidate per subject is charged for late internal assessment marks.",
+    "right_chunk_distance": 0.428,
+    "in_final_3_without_distance_limit": null,
+    "no_limit_final_3": [],
+    "hybrid_answer": null
+  },
+  {
+    "id": 23,
+    "question": "What marks do SC/ST students of Haryana need in the diploma for B.Tech. part time?",
+    "correct_answer": "45% in aggregate (50% for others).",
+    "file_name": "mdu-common-ordinance.pdf",
+    "page": 1,
+    "right_chunks": [
+      "mdu-common-ordinance.pdf-p1-c5",
+      "mdu-common-ordinance.pdf-p1-c6"
+    ],
+    "vector_rank": 2,
+    "vector_returned": 42,
+    "bm25_rank": 1,
+    "fetched_count": 10,
+    "in_fetched_10": true,
+    "rerank_position": 1,
+    "in_final_3": true,
+    "final_3": [
+      "mdu-common-ordinance.pdf-p1-c5",
+      "mdu-common-ordinance.pdf-p1-c4",
+      "mdu-common-ordinance.pdf-p4-c4"
+    ],
+    "hybrid_final_3": [
+      "mdu-common-ordinance.pdf-p1-c5",
+      "mdu-common-ordinance.pdf-p1-c4",
+      "mdu-common-ordinance.pdf-p4-c4"
+    ],
+    "in_hybrid_final_3": true,
+    "app_answer": "SC/ST students of Haryana need 45% marks in aggregate in the Diploma in Engineering for B.Tech. part time.",
+    "right_chunk_distance": 0.4,
+    "in_final_3_without_distance_limit": null,
+    "no_limit_final_3": [],
+    "hybrid_answer": null
+  },
+  {
+    "id": 24,
+    "question": "What percentage in Diploma in Pharmacy is needed for lateral entry?",
+    "correct_answer": "55% in aggregate.",
+    "file_name": "mdu-common-ordinance.pdf",
+    "page": 1,
+    "right_chunks": [
+      "mdu-common-ordinance.pdf-p1-c4"
+    ],
+    "vector_rank": 1,
+    "vector_returned": 42,
+    "bm25_rank": 1,
+    "fetched_count": 10,
+    "in_fetched_10": true,
+    "rerank_position": 1,
+    "in_final_3": true,
+    "final_3": [
+      "mdu-common-ordinance.pdf-p1-c4",
+      "mdu-common-ordinance.pdf-p1-c3",
+      "mdu-common-ordinance.pdf-p4-c2"
+    ],
+    "hybrid_final_3": [
+      "mdu-common-ordinance.pdf-p1-c4",
+      "mdu-common-ordinance.pdf-p1-c3",
+      "mdu-common-ordinance.pdf-p4-c2"
+    ],
+    "in_hybrid_final_3": true,
+    "app_answer": "The context states that for lateral entry in B.Pharmacy, a student must have passed Diploma in Pharmacy from an institution recognised by the Pharmacy Council of India, but it does not specify the required percentage in Diploma in Pharmacy. Therefore, I don't know.",
+    "right_chunk_distance": 0.354,
+    "in_final_3_without_distance_limit": null,
+    "no_limit_final_3": [],
+    "hybrid_answer": null
+  },
+  {
+    "id": 25,
+    "question": "What percentage in Diploma in Engineering is needed for lateral entry in the third semester?",
+    "correct_answer": "At least 50% in aggregate.",
+    "file_name": "mdu-common-ordinance.pdf",
+    "page": 1,
+    "right_chunks": [
+      "mdu-common-ordinance.pdf-p1-c4"
+    ],
+    "vector_rank": 1,
+    "vector_returned": 42,
+    "bm25_rank": 2,
+    "fetched_count": 10,
+    "in_fetched_10": true,
+    "rerank_position": 2,
+    "in_final_3": true,
+    "final_3": [
+      "mdu-common-ordinance.pdf-p1-c3",
+      "mdu-common-ordinance.pdf-p1-c4",
+      "mdu-common-ordinance.pdf-p3-c3"
+    ],
+    "hybrid_final_3": [
+      "mdu-common-ordinance.pdf-p1-c3",
+      "mdu-common-ordinance.pdf-p1-c4",
+      "mdu-common-ordinance.pdf-p3-c3"
+    ],
+    "in_hybrid_final_3": true,
+    "app_answer": "The context states that a candidate must have passed Diploma in Engineering with at least 50% marks in aggregate for lateral entry in the third semester.",
+    "right_chunk_distance": 0.465,
+    "in_final_3_without_distance_limit": null,
+    "no_limit_final_3": [],
+    "hybrid_answer": null
+  },
+  {
+    "id": 26,
+    "question": "How much relaxation do SC/ST students get in 10+2 marks for B.Sc. B.Ed.?",
+    "correct_answer": "5% relaxation (Haryana SC/ST only) on the 60% requirement.",
+    "file_name": "mdu-common-ordinance.pdf",
+    "page": 4,
+    "right_chunks": [
+      "mdu-common-ordinance.pdf-p4-c4"
+    ],
+    "vector_rank": 1,
+    "vector_returned": 42,
+    "bm25_rank": 1,
+    "fetched_count": 10,
+    "in_fetched_10": true,
+    "rerank_position": 1,
+    "in_final_3": true,
+    "final_3": [
+      "mdu-common-ordinance.pdf-p4-c4",
+      "mdu-common-ordinance.pdf-p4-c3",
+      "mdu-common-ordinance.pdf-p1-c5"
+    ],
+    "hybrid_final_3": [
+      "mdu-common-ordinance.pdf-p4-c4",
+      "mdu-common-ordinance.pdf-p4-c3",
+      "mdu-common-ordinance.pdf-p1-c5"
+    ],
+    "in_hybrid_final_3": true,
+    "app_answer": "SC/ST students get a 5% relaxation in 10+2 marks for B.Sc. B.Ed.",
+    "right_chunk_distance": 0.52,
+    "in_final_3_without_distance_limit": null,
+    "no_limit_final_3": [],
+    "hybrid_answer": null
+  },
+  {
+    "id": 27,
+    "question": "What is the minimum attendance required to sit in the exam?",
+    "correct_answer": "75% of lectures delivered, in theory as well as practical.",
+    "file_name": "mdu-common-ordinance.pdf",
+    "page": 2,
+    "right_chunks": [
+      "mdu-common-ordinance.pdf-p2-c3"
+    ],
+    "vector_rank": 1,
+    "vector_returned": 42,
+    "bm25_rank": 16,
+    "fetched_count": 10,
+    "in_fetched_10": true,
+    "rerank_position": 2,
+    "in_final_3": true,
+    "final_3": [
+      "mdu-common-ordinance.pdf-p3-c0",
+      "mdu-common-ordinance.pdf-p2-c3",
+      "mdu-common-ordinance.pdf-p2-c5"
+    ],
+    "hybrid_final_3": [
+      "mdu-common-ordinance.pdf-p3-c0",
+      "mdu-common-ordinance.pdf-p2-c3",
+      "mdu-common-ordinance.pdf-p1-c5"
+    ],
+    "in_hybrid_final_3": true,
+    "app_answer": "The minimum attendance required to sit in the exam is not less than 75% of lectures in both theory and practical.",
+    "right_chunk_distance": 0.482,
+    "in_final_3_without_distance_limit": null,
+    "no_limit_final_3": [],
+    "hybrid_answer": null
+  },
+  {
+    "id": 28,
+    "question": "How much shortage of lectures can the Head of the Department relax?",
+    "correct_answer": "Up to 20%.",
+    "file_name": "mdu-common-ordinance.pdf",
+    "page": 2,
+    "right_chunks": [
+      "mdu-common-ordinance.pdf-p2-c3"
+    ],
+    "vector_rank": 1,
+    "vector_returned": 42,
+    "bm25_rank": 1,
+    "fetched_count": 10,
+    "in_fetched_10": true,
+    "rerank_position": 1,
+    "in_final_3": true,
+    "final_3": [
+      "mdu-common-ordinance.pdf-p2-c3",
+      "mdu-common-ordinance.pdf-p2-c1",
+      "mdu-common-ordinance.pdf-p2-c2"
+    ],
+    "hybrid_final_3": [
+      "mdu-common-ordinance.pdf-p2-c3",
+      "mdu-common-ordinance.pdf-p2-c1",
+      "mdu-common-ordinance.pdf-p2-c2"
+    ],
+    "in_hybrid_final_3": true,
+    "app_answer": "The Head of the Department can relax a shortage of lectures up to 20%.",
+    "right_chunk_distance": 0.597,
+    "in_final_3_without_distance_limit": null,
+    "no_limit_final_3": [],
+    "hybrid_answer": null
+  },
+  {
+    "id": 29,
+    "question": "What is the maximum number of years to pass the course?",
+    "correct_answer": "Seven years from admission.",
+    "file_name": "mdu-common-ordinance.pdf",
+    "page": 3,
+    "right_chunks": [
+      "mdu-common-ordinance.pdf-p3-c2"
+    ],
+    "vector_rank": 1,
+    "vector_returned": 42,
+    "bm25_rank": 1,
+    "fetched_count": 10,
+    "in_fetched_10": true,
+    "rerank_position": 1,
+    "in_final_3": true,
+    "final_3": [
+      "mdu-common-ordinance.pdf-p3-c2",
+      "mdu-common-ordinance.pdf-p1-c5",
+      "mdu-common-ordinance.pdf-p1-c0"
+    ],
+    "hybrid_final_3": [
+      "mdu-common-ordinance.pdf-p3-c2",
+      "mdu-common-ordinance.pdf-p1-c5",
+      "mdu-common-ordinance.pdf-p1-c0"
+    ],
+    "in_hybrid_final_3": true,
+    "app_answer": "The maximum number of years to pass the course is seven years.",
+    "right_chunk_distance": 0.582,
+    "in_final_3_without_distance_limit": null,
+    "no_limit_final_3": [],
+    "hybrid_answer": null
+  },
+  {
+    "id": 30,
+    "question": "How much work experience is needed for B.Tech. evening classes?",
+    "correct_answer": "At least 2 years.",
+    "file_name": "mdu-common-ordinance.pdf",
+    "page": 1,
+    "right_chunks": [
+      "mdu-common-ordinance.pdf-p1-c5"
+    ],
+    "vector_rank": 1,
+    "vector_returned": 42,
+    "bm25_rank": 1,
+    "fetched_count": 10,
+    "in_fetched_10": true,
+    "rerank_position": 1,
+    "in_final_3": true,
+    "final_3": [
+      "mdu-common-ordinance.pdf-p1-c5",
+      "Abhishek_Bhadoriya_Resume.pdf-p1-c3",
+      "mdu-common-ordinance.pdf-p1-c4"
+    ],
+    "hybrid_final_3": [
+      "mdu-common-ordinance.pdf-p1-c5",
+      "Abhishek_Bhadoriya_Resume.pdf-p1-c3",
+      "mdu-common-ordinance.pdf-p1-c4"
+    ],
+    "in_hybrid_final_3": true,
+    "app_answer": "At least 2 years of work experience is needed for B.Tech. evening classes.",
+    "right_chunk_distance": 0.418,
+    "in_final_3_without_distance_limit": null,
+    "no_limit_final_3": [],
+    "hybrid_answer": null
+  },
+  {
+    "id": 31,
+    "question": "How many marks are needed for 1st Class Degree with Distinction?",
+    "correct_answer": "75% or more marks in a course in the first attempt.",
+    "file_name": "mdu-common-ordinance.pdf",
+    "page": 4,
+    "right_chunks": [
+      "mdu-common-ordinance.pdf-p4-c1"
+    ],
+    "vector_rank": 1,
+    "vector_returned": 42,
+    "bm25_rank": 1,
+    "fetched_count": 10,
+    "in_fetched_10": true,
+    "rerank_position": 2,
+    "in_final_3": true,
+    "final_3": [
+      "mdu-common-ordinance.pdf-p4-c2",
+      "mdu-common-ordinance.pdf-p4-c1",
+      "mdu-common-ordinance.pdf-p4-c0"
+    ],
+    "hybrid_final_3": [
+      "mdu-common-ordinance.pdf-p4-c2",
+      "mdu-common-ordinance.pdf-p4-c1",
+      "mdu-common-ordinance.pdf-p4-c0"
+    ],
+    "in_hybrid_final_3": true,
+    "app_answer": "75% or more marks are needed for 1st Class Degree with Distinction.",
+    "right_chunk_distance": 0.412,
+    "in_final_3_without_distance_limit": null,
+    "no_limit_final_3": [],
+    "hybrid_answer": null
+  },
+  {
+    "id": 32,
+    "question": "Can B.Pharmacy students give an improvement exam?",
+    "correct_answer": "No, there is no improvement facility for B.Pharmacy students.",
+    "file_name": "mdu-common-ordinance.pdf",
+    "page": 4,
+    "right_chunks": [
+      "mdu-common-ordinance.pdf-p4-c5"
+    ],
+    "vector_rank": 1,
+    "vector_returned": 42,
+    "bm25_rank": 2,
+    "fetched_count": 10,
+    "in_fetched_10": true,
+    "rerank_position": 2,
+    "in_final_3": true,
+    "final_3": [
+      "mdu-common-ordinance.pdf-p4-c6",
+      "mdu-common-ordinance.pdf-p4-c5",
+      "mdu-common-ordinance.pdf-p1-c3"
+    ],
+    "hybrid_final_3": [
+      "mdu-common-ordinance.pdf-p4-c6",
+      "mdu-common-ordinance.pdf-p4-c5",
+      "mdu-common-ordinance.pdf-p1-c3"
+    ],
+    "in_hybrid_final_3": true,
+    "app_answer": "No, B.Pharmacy students have no improvement facilities.",
+    "right_chunk_distance": 0.468,
+    "in_final_3_without_distance_limit": null,
+    "no_limit_final_3": [],
+    "hybrid_answer": null
+  },
+  {
+    "id": 33,
+    "question": "After how many days of the result will sessional marks not be accepted by the University?",
+    "correct_answer": "After 30 days of the declaration of results.",
+    "file_name": "mdu-common-ordinance.pdf",
+    "page": 2,
+    "right_chunks": [
+      "mdu-common-ordinance.pdf-p2-c1"
+    ],
+    "vector_rank": 2,
+    "vector_returned": 42,
+    "bm25_rank": 1,
+    "fetched_count": 10,
+    "in_fetched_10": true,
+    "rerank_position": 1,
+    "in_final_3": true,
+    "final_3": [
+      "mdu-common-ordinance.pdf-p2-c1",
+      "mdu-common-ordinance.pdf-p2-c2",
+      "mdu-common-ordinance.pdf-p4-c5"
+    ],
+    "hybrid_final_3": [
+      "mdu-common-ordinance.pdf-p2-c1",
+      "mdu-common-ordinance.pdf-p2-c2",
+      "mdu-common-ordinance.pdf-p4-c5"
+    ],
+    "in_hybrid_final_3": true,
+    "app_answer": "Sessional marks will not be accepted by the University if received after 30 days of the declaration of results.",
+    "right_chunk_distance": 0.501,
+    "in_final_3_without_distance_limit": null,
+    "no_limit_final_3": [],
+    "hybrid_answer": null
+  },
+  {
+    "id": 34,
+    "question": "Within how many days must colleges send sessional marks after the exam starts?",
+    "correct_answer": "Within 20 days after commencement of the examination.",
+    "file_name": "mdu-common-ordinance.pdf",
+    "page": 2,
+    "right_chunks": [
+      "mdu-common-ordinance.pdf-p2-c1"
+    ],
+    "vector_rank": 1,
+    "vector_returned": 42,
+    "bm25_rank": 1,
+    "fetched_count": 10,
+    "in_fetched_10": true,
+    "rerank_position": 1,
+    "in_final_3": true,
+    "final_3": [
+      "mdu-common-ordinance.pdf-p2-c1",
+      "mdu-common-ordinance.pdf-p2-c2",
+      "mdu-common-ordinance.pdf-p2-c0"
+    ],
+    "hybrid_final_3": [
+      "mdu-common-ordinance.pdf-p2-c1",
+      "mdu-common-ordinance.pdf-p4-c6",
+      "mdu-common-ordinance.pdf-p2-c0"
+    ],
+    "in_hybrid_final_3": true,
+    "app_answer": "Colleges must send sessional marks within 20 days after the commencement of the examination.",
+    "right_chunk_distance": 0.497,
+    "in_final_3_without_distance_limit": null,
+    "no_limit_final_3": [],
+    "hybrid_answer": null
+  },
+  {
+    "id": 35,
+    "question": "When is the supplementary exam for 7th and 8th semester held?",
+    "correct_answer": "For both simultaneously, after every six months.",
+    "file_name": "mdu-common-ordinance.pdf",
+    "page": 1,
+    "right_chunks": [
+      "mdu-common-ordinance.pdf-p1-c1"
+    ],
+    "vector_rank": 1,
+    "vector_returned": 42,
+    "bm25_rank": 1,
+    "fetched_count": 10,
+    "in_fetched_10": true,
+    "rerank_position": 1,
+    "in_final_3": true,
+    "final_3": [
+      "mdu-common-ordinance.pdf-p1-c1",
+      "mdu-common-ordinance.pdf-p1-c0",
+      "mdu-common-ordinance.pdf-p3-c3"
+    ],
+    "hybrid_final_3": [
+      "mdu-common-ordinance.pdf-p1-c1",
+      "mdu-common-ordinance.pdf-p4-c0",
+      "mdu-common-ordinance.pdf-p1-c0"
+    ],
+    "in_hybrid_final_3": true,
+    "app_answer": "The supplementary examination for 7th and 8th semesters is held simultaneously after every six months.",
+    "right_chunk_distance": 0.374,
+    "in_final_3_without_distance_limit": null,
+    "no_limit_final_3": [],
+    "hybrid_answer": null
+  },
+  {
+    "id": 36,
+    "question": "Which council must recognise the institution for D.Pharmacy lateral entry students?",
+    "correct_answer": "The Pharmacy Council of India, New Delhi.",
+    "file_name": "mdu-common-ordinance.pdf",
+    "page": 1,
+    "right_chunks": [
+      "mdu-common-ordinance.pdf-p1-c4"
+    ],
+    "vector_rank": 1,
+    "vector_returned": 42,
+    "bm25_rank": 1,
+    "fetched_count": 10,
+    "in_fetched_10": true,
+    "rerank_position": 1,
+    "in_final_3": true,
+    "final_3": [
+      "mdu-common-ordinance.pdf-p1-c4",
+      "mdu-common-ordinance.pdf-p4-c2",
+      "mdu-common-ordinance.pdf-p1-c3"
+    ],
+    "hybrid_final_3": [
+      "mdu-common-ordinance.pdf-p1-c4",
+      "mdu-common-ordinance.pdf-p4-c2",
+      "mdu-common-ordinance.pdf-p1-c3"
+    ],
+    "in_hybrid_final_3": true,
+    "app_answer": "The Pharmacy Council of India, New Delhi must recognise the institution for D.Pharmacy lateral entry students.",
+    "right_chunk_distance": 0.426,
+    "in_final_3_without_distance_limit": null,
+    "no_limit_final_3": [],
+    "hybrid_answer": null
+  },
+  {
+    "id": 37,
+    "question": "Are D.Pharmacy marks counted in the division of B.Pharmacy lateral entry students?",
+    "correct_answer": "Yes, the aggregate of D.Pharmacy and part II, III and IV of B.Pharmacy is used.",
+    "file_name": "mdu-common-ordinance.pdf",
+    "page": 4,
+    "right_chunks": [
+      "mdu-common-ordinance.pdf-p4-c2"
+    ],
+    "vector_rank": 1,
+    "vector_returned": 42,
+    "bm25_rank": 1,
+    "fetched_count": 10,
+    "in_fetched_10": true,
+    "rerank_position": 2,
+    "in_final_3": true,
+    "final_3": [
+      "mdu-common-ordinance.pdf-p1-c4",
+      "mdu-common-ordinance.pdf-p4-c2",
+      "mdu-common-ordinance.pdf-p1-c3"
+    ],
+    "hybrid_final_3": [
+      "mdu-common-ordinance.pdf-p1-c4",
+      "mdu-common-ordinance.pdf-p4-c2",
+      "mdu-common-ordinance.pdf-p1-c3"
+    ],
+    "in_hybrid_final_3": true,
+    "app_answer": "Yes, D.Pharmacy marks are counted in the division of B.Pharmacy lateral entry students.",
+    "right_chunk_distance": 0.383,
+    "in_final_3_without_distance_limit": null,
+    "no_limit_final_3": [],
+    "hybrid_answer": null
+  },
+  {
+    "id": 38,
+    "question": "By how much was the grace rule batch job time reduced?",
+    "correct_answer": "By 70%, from 10 hours to 3 hours.",
+    "file_name": "Abhishek_Bhadoriya_Resume.pdf",
+    "page": 1,
+    "right_chunks": [
+      "Abhishek_Bhadoriya_Resume.pdf-p1-c4"
+    ],
+    "vector_rank": 1,
+    "vector_returned": 42,
+    "bm25_rank": 1,
+    "fetched_count": 1,
+    "in_fetched_10": true,
+    "rerank_position": 1,
+    "in_final_3": true,
+    "final_3": [
+      "Abhishek_Bhadoriya_Resume.pdf-p1-c4"
+    ],
+    "hybrid_final_3": [
+      "Abhishek_Bhadoriya_Resume.pdf-p1-c4",
+      "mdu-common-ordinance.pdf-p3-c6",
+      "mdu-common-ordinance.pdf-p1-c5"
+    ],
+    "in_hybrid_final_3": true,
+    "app_answer": "The grace rule batch job time was reduced by 70%.",
+    "right_chunk_distance": 0.613,
+    "in_final_3_without_distance_limit": null,
+    "no_limit_final_3": [],
+    "hybrid_answer": null
+  },
+  {
+    "id": 39,
+    "question": "How many DSA problems has Abhishek solved?",
+    "correct_answer": "More than 250 (250+).",
+    "file_name": "Abhishek_Bhadoriya_Resume.pdf",
+    "page": 2,
+    "right_chunks": [
+      "Abhishek_Bhadoriya_Resume.pdf-p2-c1"
+    ],
+    "vector_rank": 2,
+    "vector_returned": 42,
+    "bm25_rank": 1,
+    "fetched_count": 10,
+    "in_fetched_10": true,
+    "rerank_position": 1,
+    "in_final_3": true,
+    "final_3": [
+      "Abhishek_Bhadoriya_Resume.pdf-p2-c1",
+      "Abhishek_Bhadoriya_Resume.pdf-p2-c2",
+      "Abhishek_Bhadoriya_Resume.pdf-p1-c0"
+    ],
+    "hybrid_final_3": [
+      "Abhishek_Bhadoriya_Resume.pdf-p2-c1",
+      "Abhishek_Bhadoriya_Resume.pdf-p2-c2",
+      "Abhishek_Bhadoriya_Resume.pdf-p1-c4"
+    ],
+    "in_hybrid_final_3": true,
+    "app_answer": "Abhishek has solved 250+ data structures and algorithms (DSA) problems.",
+    "right_chunk_distance": 0.509,
+    "in_final_3_without_distance_limit": null,
+    "no_limit_final_3": [],
+    "hybrid_answer": null
+  },
+  {
+    "id": 40,
+    "question": "From which university did Abhishek complete BCA?",
+    "correct_answer": "Maharshi Dayanand University (2020 to 2023).",
+    "file_name": "Abhishek_Bhadoriya_Resume.pdf",
+    "page": 2,
+    "right_chunks": [
+      "Abhishek_Bhadoriya_Resume.pdf-p2-c2"
+    ],
+    "vector_rank": 1,
+    "vector_returned": 42,
+    "bm25_rank": 1,
+    "fetched_count": 10,
+    "in_fetched_10": true,
+    "rerank_position": 1,
+    "in_final_3": true,
+    "final_3": [
+      "Abhishek_Bhadoriya_Resume.pdf-p2-c2",
+      "Abhishek_Bhadoriya_Resume.pdf-p1-c6",
+      "Abhishek_Bhadoriya_Resume.pdf-p1-c0"
+    ],
+    "hybrid_final_3": [
+      "Abhishek_Bhadoriya_Resume.pdf-p2-c2",
+      "Abhishek_Bhadoriya_Resume.pdf-p1-c0",
+      "Abhishek_Bhadoriya_Resume.pdf-p1-c6"
+    ],
+    "in_hybrid_final_3": true,
+    "app_answer": "Abhishek completed his BCA from Maharshi Dayanand University.",
+    "right_chunk_distance": 0.445,
+    "in_final_3_without_distance_limit": null,
+    "no_limit_final_3": [],
+    "hybrid_answer": null
+  }
+]

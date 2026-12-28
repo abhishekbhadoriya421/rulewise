@@ -7,7 +7,7 @@ class LLM:
         prompt = f""" 
                     Answer the question using only the context below. 
                     If the answer is not in the context, say "I don't know".
-                    Keep the answer to one oretwo lines.
+                    Keep the answer short, but include every condition and number.
                     Context: {context}
                     Question: {question}
                 """

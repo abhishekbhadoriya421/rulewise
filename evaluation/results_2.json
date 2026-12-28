@@ -1,0 +1,674 @@
+[
+  {
+    "id": 41,
+    "question": "What does clause 9(iii) say?",
+    "correct_answer": "40% is needed in the aggregate of each theory paper and internal assessment (and practical, where it is part of the theory paper).",
+    "file_name": "mdu-common-ordinance.pdf",
+    "page": 2,
+    "right_chunks": [
+      "mdu-common-ordinance.pdf-p2-c6"
+    ],
+    "vector_rank": 19,
+    "vector_returned": 42,
+    "bm25_rank": 6,
+    "fetched_count": 4,
+    "in_fetched_10": false,
+    "rerank_position": null,
+    "in_final_3": false,
+    "final_3": [
+      "mdu-common-ordinance.pdf-p3-c3",
+      "mdu-common-ordinance.pdf-p3-c1",
+      "mdu-common-ordinance.pdf-p4-c5"
+    ],
+    "hybrid_final_3": [
+      "mdu-common-ordinance.pdf-p3-c3",
+      "mdu-common-ordinance.pdf-p3-c0",
+      "mdu-common-ordinance.pdf-p4-c2"
+    ],
+    "in_hybrid_final_3": false,
+    "app_answer": "I don't know.",
+    "right_chunk_distance": 0.798,
+    "in_final_3_without_distance_limit": false,
+    "no_limit_final_3": [
+      "mdu-common-ordinance.pdf-p3-c3",
+      "mdu-common-ordinance.pdf-p2-c1",
+      "mdu-common-ordinance.pdf-p3-c1"
+    ],
+    "hybrid_answer": "I don't know."
+  },
+  {
+    "id": 42,
+    "question": "What does clause 11(i) say?",
+    "correct_answer": "A candidate who fails or misses a semester exam can clear re-appear papers, or improve the result, within seven years.",
+    "file_name": "mdu-common-ordinance.pdf",
+    "page": 3,
+    "right_chunks": [
+      "mdu-common-ordinance.pdf-p3-c1"
+    ],
+    "vector_rank": 1,
+    "vector_returned": 42,
+    "bm25_rank": 1,
+    "fetched_count": 2,
+    "in_fetched_10": true,
+    "rerank_position": 1,
+    "in_final_3": true,
+    "final_3": [
+      "mdu-common-ordinance.pdf-p3-c1",
+      "mdu-common-ordinance.pdf-p4-c5"
+    ],
+    "hybrid_final_3": [
+      "mdu-common-ordinance.pdf-p3-c1",
+      "mdu-common-ordinance.pdf-p4-c5",
+      "mdu-common-ordinance.pdf-p3-c0"
+    ],
+    "in_hybrid_final_3": true,
+    "app_answer": "Clause 11(i) says that a candidate who fails to pass or fails to appear in any semester examination will be allowed to clear the re-appear paper(s) and improve their result within a period of seven years.",
+    "right_chunk_distance": 0.64,
+    "in_final_3_without_distance_limit": null,
+    "no_limit_final_3": [],
+    "hybrid_answer": null
+  },
+  {
+    "id": 43,
+    "question": "What does clause 7(c) say?",
+    "correct_answer": "At least 75% of lectures must be attended in theory and practical; up to 20% shortage can be relaxed.",
+    "file_name": "mdu-common-ordinance.pdf",
+    "page": 2,
+    "right_chunks": [
+      "mdu-common-ordinance.pdf-p2-c3"
+    ],
+    "vector_rank": 1,
+    "vector_returned": 42,
+    "bm25_rank": 2,
+    "fetched_count": 5,
+    "in_fetched_10": true,
+    "rerank_position": 1,
+    "in_final_3": true,
+    "final_3": [
+      "mdu-common-ordinance.pdf-p2-c3",
+      "mdu-common-ordinance.pdf-p3-c1",
+      "mdu-common-ordinance.pdf-p2-c2"
+    ],
+    "hybrid_final_3": [
+      "mdu-common-ordinance.pdf-p2-c3",
+      "mdu-common-ordinance.pdf-p3-c3",
+      "mdu-common-ordinance.pdf-p3-c1"
+    ],
+    "in_hybrid_final_3": true,
+    "app_answer": "Clause 7(c) says the candidate must have attended not less than 75% of lectures delivered in theory as well as practical. Relaxation up to 20% in shortage of lectures is allowed by the Head of the Department/Principal under specific grounds.",
+    "right_chunk_distance": 0.712,
+    "in_final_3_without_distance_limit": null,
+    "no_limit_final_3": [],
+    "hybrid_answer": null
+  },
+  {
+    "id": 44,
+    "question": "What does clause 7(d) say?",
+    "correct_answer": "B.A./B.Sc./B.Com. B.Ed. students need at least 25% in the aggregate of all subjects in the House Examination.",
+    "file_name": "mdu-common-ordinance.pdf",
+    "page": 2,
+    "right_chunks": [
+      "mdu-common-ordinance.pdf-p2-c4"
+    ],
+    "vector_rank": 17,
+    "vector_returned": 42,
+    "bm25_rank": 14,
+    "fetched_count": 10,
+    "in_fetched_10": false,
+    "rerank_position": null,
+    "in_final_3": false,
+    "final_3": [
+      "mdu-common-ordinance.pdf-p3-c3",
+      "mdu-common-ordinance.pdf-p3-c1",
+      "mdu-common-ordinance.pdf-p2-c3"
+    ],
+    "hybrid_final_3": [
+      "mdu-common-ordinance.pdf-p3-c0",
+      "mdu-common-ordinance.pdf-p3-c3",
+      "mdu-common-ordinance.pdf-p3-c1"
+    ],
+    "in_hybrid_final_3": false,
+    "app_answer": "I don't know.",
+    "right_chunk_distance": 0.771,
+    "in_final_3_without_distance_limit": false,
+    "no_limit_final_3": [
+      "mdu-common-ordinance.pdf-p3-c3",
+      "mdu-common-ordinance.pdf-p3-c1",
+      "mdu-common-ordinance.pdf-p2-c3"
+    ],
+    "hybrid_answer": "I don't know."
+  },
+  {
+    "id": 45,
+    "question": "Which clause is about grace marks?",
+    "correct_answer": "Clause 14.",
+    "file_name": "mdu-common-ordinance.pdf",
+    "page": 3,
+    "right_chunks": [
+      "mdu-common-ordinance.pdf-p3-c6"
+    ],
+    "vector_rank": 1,
+    "vector_returned": 42,
+    "bm25_rank": 4,
+    "fetched_count": 7,
+    "in_fetched_10": true,
+    "rerank_position": 1,
+    "in_final_3": true,
+    "final_3": [
+      "mdu-common-ordinance.pdf-p3-c6",
+      "mdu-common-ordinance.pdf-p4-c1",
+      "mdu-common-ordinance.pdf-p4-c5"
+    ],
+    "hybrid_final_3": [
+      "mdu-common-ordinance.pdf-p3-c6",
+      "mdu-common-ordinance.pdf-p4-c1",
+      "mdu-common-ordinance.pdf-p4-c5"
+    ],
+    "in_hybrid_final_3": true,
+    "app_answer": "Clause 14 is about grace marks.",
+    "right_chunk_distance": 0.612,
+    "in_final_3_without_distance_limit": null,
+    "no_limit_final_3": [],
+    "hybrid_answer": null
+  },
+  {
+    "id": 46,
+    "question": "Which clause is about the medium of instruction?",
+    "correct_answer": "Clause 8.",
+    "file_name": "mdu-common-ordinance.pdf",
+    "page": 2,
+    "right_chunks": [
+      "mdu-common-ordinance.pdf-p2-c5"
+    ],
+    "vector_rank": 1,
+    "vector_returned": 42,
+    "bm25_rank": 1,
+    "fetched_count": 10,
+    "in_fetched_10": true,
+    "rerank_position": 2,
+    "in_final_3": true,
+    "final_3": [
+      "mdu-common-ordinance.pdf-p3-c3",
+      "mdu-common-ordinance.pdf-p2-c5",
+      "mdu-common-ordinance.pdf-p4-c5"
+    ],
+    "hybrid_final_3": [
+      "mdu-common-ordinance.pdf-p3-c3",
+      "mdu-common-ordinance.pdf-p2-c5",
+      "mdu-common-ordinance.pdf-p4-c5"
+    ],
+    "in_hybrid_final_3": true,
+    "app_answer": "Clause 8 is about the medium of instruction.",
+    "right_chunk_distance": 0.58,
+    "in_final_3_without_distance_limit": null,
+    "no_limit_final_3": [],
+    "hybrid_answer": null
+  },
+  {
+    "id": 47,
+    "question": "How are marks counted for a student who migrates from another University?",
+    "correct_answer": "Only marks obtained in this University count, increased proportionately to the maximum marks of M.D.University.",
+    "file_name": "mdu-common-ordinance.pdf",
+    "page": 4,
+    "right_chunks": [
+      "mdu-common-ordinance.pdf-p4-c2"
+    ],
+    "vector_rank": 1,
+    "vector_returned": 42,
+    "bm25_rank": 8,
+    "fetched_count": 10,
+    "in_fetched_10": true,
+    "rerank_position": 1,
+    "in_final_3": true,
+    "final_3": [
+      "mdu-common-ordinance.pdf-p4-c2",
+      "mdu-common-ordinance.pdf-p4-c3",
+      "mdu-common-ordinance.pdf-p2-c0"
+    ],
+    "hybrid_final_3": [
+      "mdu-common-ordinance.pdf-p4-c2",
+      "mdu-common-ordinance.pdf-p4-c3",
+      "mdu-common-ordinance.pdf-p2-c0"
+    ],
+    "in_hybrid_final_3": true,
+    "app_answer": "For a student who migrates from another university, the marks obtained in this university are taken into account and increased proportionately to match the maximum marks of M.D. University, Rohtak.",
+    "right_chunk_distance": 0.537,
+    "in_final_3_without_distance_limit": null,
+    "no_limit_final_3": [],
+    "hybrid_answer": null
+  },
+  {
+    "id": 48,
+    "question": "Can compartment candidates take admission?",
+    "correct_answer": "No, candidates placed under compartment in the qualifying examination are not eligible.",
+    "file_name": "mdu-common-ordinance.pdf",
+    "page": 1,
+    "right_chunks": [
+      "mdu-common-ordinance.pdf-p1-c6"
+    ],
+    "vector_rank": 1,
+    "vector_returned": 42,
+    "bm25_rank": 1,
+    "fetched_count": 10,
+    "in_fetched_10": true,
+    "rerank_position": 1,
+    "in_final_3": true,
+    "final_3": [
+      "mdu-common-ordinance.pdf-p1-c6",
+      "mdu-common-ordinance.pdf-p4-c3",
+      "mdu-common-ordinance.pdf-p1-c3"
+    ],
+    "hybrid_final_3": [
+      "mdu-common-ordinance.pdf-p1-c6",
+      "mdu-common-ordinance.pdf-p4-c3",
+      "mdu-common-ordinance.pdf-p1-c3"
+    ],
+    "in_hybrid_final_3": true,
+    "app_answer": "No, candidates placed under compartment in the qualifying examination shall not be eligible for admission.",
+    "right_chunk_distance": 0.535,
+    "in_final_3_without_distance_limit": null,
+    "no_limit_final_3": [],
+    "hybrid_answer": null
+  },
+  {
+    "id": 49,
+    "question": "What will be notified in the Admission Brochure?",
+    "correct_answer": "Other conditions such as percentage of marks in the qualifying examination and subject combination.",
+    "file_name": "mdu-common-ordinance.pdf",
+    "page": 1,
+    "right_chunks": [
+      "mdu-common-ordinance.pdf-p1-c3"
+    ],
+    "vector_rank": 3,
+    "vector_returned": 42,
+    "bm25_rank": 1,
+    "fetched_count": 10,
+    "in_fetched_10": true,
+    "rerank_position": 1,
+    "in_final_3": true,
+    "final_3": [
+      "mdu-common-ordinance.pdf-p1-c3",
+      "mdu-common-ordinance.pdf-p1-c2",
+      "mdu-common-ordinance.pdf-p4-c3"
+    ],
+    "hybrid_final_3": [
+      "mdu-common-ordinance.pdf-p1-c3",
+      "mdu-common-ordinance.pdf-p1-c2",
+      "mdu-common-ordinance.pdf-p1-c1"
+    ],
+    "in_hybrid_final_3": true,
+    "app_answer": "Other conditions as to percentage of marks in the qualifying examinations, subject(s) combination, etc. shall be notified in the Admission Brochure.",
+    "right_chunk_distance": 0.64,
+    "in_final_3_without_distance_limit": null,
+    "no_limit_final_3": [],
+    "hybrid_answer": null
+  },
+  {
+    "id": 50,
+    "question": "What does the Academic Council prescribe?",
+    "correct_answer": "The syllabus and scheme of examination.",
+    "file_name": "mdu-common-ordinance.pdf",
+    "page": 1,
+    "right_chunks": [
+      "mdu-common-ordinance.pdf-p1-c6"
+    ],
+    "vector_rank": 19,
+    "vector_returned": 42,
+    "bm25_rank": 1,
+    "fetched_count": 10,
+    "in_fetched_10": false,
+    "rerank_position": null,
+    "in_final_3": false,
+    "final_3": [
+      "mdu-common-ordinance.pdf-p3-c4",
+      "mdu-common-ordinance.pdf-p2-c4",
+      "mdu-common-ordinance.pdf-p2-c0"
+    ],
+    "hybrid_final_3": [
+      "mdu-common-ordinance.pdf-p1-c6",
+      "mdu-common-ordinance.pdf-p1-c0",
+      "mdu-common-ordinance.pdf-p1-c4"
+    ],
+    "in_hybrid_final_3": true,
+    "app_answer": "I don't know.",
+    "right_chunk_distance": 0.678,
+    "in_final_3_without_distance_limit": false,
+    "no_limit_final_3": [
+      "mdu-common-ordinance.pdf-p3-c4",
+      "mdu-common-ordinance.pdf-p2-c4",
+      "mdu-common-ordinance.pdf-p2-c0"
+    ],
+    "hybrid_answer": "The Academic Council prescribes the syllabus and scheme of examination."
+  },
+  {
+    "id": 51,
+    "question": "Do I have to pay the dues again if I become ineligible for promotion?",
+    "correct_answer": "No.",
+    "file_name": "mdu-common-ordinance.pdf",
+    "page": 3,
+    "right_chunks": [
+      "mdu-common-ordinance.pdf-p3-c5"
+    ],
+    "vector_rank": 1,
+    "vector_returned": 42,
+    "bm25_rank": 1,
+    "fetched_count": 7,
+    "in_fetched_10": true,
+    "rerank_position": 1,
+    "in_final_3": true,
+    "final_3": [
+      "mdu-common-ordinance.pdf-p3-c5",
+      "mdu-common-ordinance.pdf-p3-c4",
+      "mdu-common-ordinance.pdf-p3-c3"
+    ],
+    "hybrid_final_3": [
+      "mdu-common-ordinance.pdf-p3-c5",
+      "mdu-common-ordinance.pdf-p3-c4",
+      "mdu-common-ordinance.pdf-p3-c3"
+    ],
+    "in_hybrid_final_3": true,
+    "app_answer": "No, you do not have to pay the dues again if you become ineligible for promotion.",
+    "right_chunk_distance": 0.533,
+    "in_final_3_without_distance_limit": null,
+    "no_limit_final_3": [],
+    "hybrid_answer": null
+  },
+  {
+    "id": 52,
+    "question": "Where was Winston used?",
+    "correct_answer": "For logging, in the APIs built at Samarth E-Gov.",
+    "file_name": "Abhishek_Bhadoriya_Resume.pdf",
+    "page": 1,
+    "right_chunks": [
+      "Abhishek_Bhadoriya_Resume.pdf-p1-c5"
+    ],
+    "vector_rank": 12,
+    "vector_returned": 42,
+    "bm25_rank": 3,
+    "fetched_count": 0,
+    "in_fetched_10": false,
+    "rerank_position": null,
+    "in_final_3": false,
+    "final_3": [],
+    "hybrid_final_3": [
+      "Abhishek_Bhadoriya_Resume.pdf-p1-c3",
+      "Abhishek_Bhadoriya_Resume.pdf-p1-c5",
+      "Abhishek_Bhadoriya_Resume.pdf-p1-c2"
+    ],
+    "in_hybrid_final_3": true,
+    "app_answer": "Information not found in the rulebook",
+    "right_chunk_distance": 0.928,
+    "in_final_3_without_distance_limit": false,
+    "no_limit_final_3": [
+      "Abhishek_Bhadoriya_Resume.pdf-p1-c3",
+      "Abhishek_Bhadoriya_Resume.pdf-p1-c2",
+      "Abhishek_Bhadoriya_Resume.pdf-p1-c6"
+    ],
+    "hybrid_answer": "Winston was used for logging in the backend APIs that handle thousands of users."
+  },
+  {
+    "id": 53,
+    "question": "What is the batch size of the Redis queue?",
+    "correct_answer": "5,000.",
+    "file_name": "Abhishek_Bhadoriya_Resume.pdf",
+    "page": 1,
+    "right_chunks": [
+      "Abhishek_Bhadoriya_Resume.pdf-p1-c3"
+    ],
+    "vector_rank": 4,
+    "vector_returned": 42,
+    "bm25_rank": 1,
+    "fetched_count": 3,
+    "in_fetched_10": false,
+    "rerank_position": null,
+    "in_final_3": false,
+    "final_3": [
+      "Abhishek_Bhadoriya_Resume.pdf-p1-c7",
+      "Abhishek_Bhadoriya_Resume.pdf-p1-c8",
+      "Abhishek_Bhadoriya_Resume.pdf-p1-c4"
+    ],
+    "hybrid_final_3": [
+      "Abhishek_Bhadoriya_Resume.pdf-p1-c3",
+      "Abhishek_Bhadoriya_Resume.pdf-p1-c7",
+      "Abhishek_Bhadoriya_Resume.pdf-p1-c8"
+    ],
+    "in_hybrid_final_3": true,
+    "app_answer": "I don't know.",
+    "right_chunk_distance": 0.759,
+    "in_final_3_without_distance_limit": true,
+    "no_limit_final_3": [
+      "Abhishek_Bhadoriya_Resume.pdf-p1-c3",
+      "Abhishek_Bhadoriya_Resume.pdf-p1-c7",
+      "Abhishek_Bhadoriya_Resume.pdf-p1-c8"
+    ],
+    "hybrid_answer": "The batch size of the Redis queue is 5,000."
+  },
+  {
+    "id": 54,
+    "question": "Which design pattern was used for promotion rules?",
+    "correct_answer": "The Factory design pattern.",
+    "file_name": "Abhishek_Bhadoriya_Resume.pdf",
+    "page": 1,
+    "right_chunks": [
+      "Abhishek_Bhadoriya_Resume.pdf-p1-c3"
+    ],
+    "vector_rank": 2,
+    "vector_returned": 42,
+    "bm25_rank": 1,
+    "fetched_count": 3,
+    "in_fetched_10": true,
+    "rerank_position": 1,
+    "in_final_3": true,
+    "final_3": [
+      "Abhishek_Bhadoriya_Resume.pdf-p1-c3",
+      "Abhishek_Bhadoriya_Resume.pdf-p1-c4",
+      "mdu-common-ordinance.pdf-p3-c4"
+    ],
+    "hybrid_final_3": [
+      "Abhishek_Bhadoriya_Resume.pdf-p1-c3",
+      "Abhishek_Bhadoriya_Resume.pdf-p1-c4",
+      "mdu-common-ordinance.pdf-p3-c4"
+    ],
+    "in_hybrid_final_3": true,
+    "app_answer": "The Factory design pattern was used for promotion rules.",
+    "right_chunk_distance": 0.739,
+    "in_final_3_without_distance_limit": null,
+    "no_limit_final_3": [],
+    "hybrid_answer": null
+  },
+  {
+    "id": 55,
+    "question": "How many years of prices was StockBot trained on?",
+    "correct_answer": "10 years.",
+    "file_name": "Abhishek_Bhadoriya_Resume.pdf",
+    "page": 2,
+    "right_chunks": [
+      "Abhishek_Bhadoriya_Resume.pdf-p2-c0"
+    ],
+    "vector_rank": 1,
+    "vector_returned": 42,
+    "bm25_rank": 1,
+    "fetched_count": 1,
+    "in_fetched_10": true,
+    "rerank_position": 1,
+    "in_final_3": true,
+    "final_3": [
+      "Abhishek_Bhadoriya_Resume.pdf-p2-c0"
+    ],
+    "hybrid_final_3": [
+      "Abhishek_Bhadoriya_Resume.pdf-p2-c0",
+      "mdu-common-ordinance.pdf-p1-c5",
+      "mdu-common-ordinance.pdf-p3-c2"
+    ],
+    "in_hybrid_final_3": true,
+    "app_answer": "StockBot was trained on 10 years of prices.",
+    "right_chunk_distance": 0.565,
+    "in_final_3_without_distance_limit": null,
+    "no_limit_final_3": [],
+    "hybrid_answer": null
+  },
+  {
+    "id": 56,
+    "question": "After how many seconds does DB Console stop a read?",
+    "correct_answer": "20 seconds.",
+    "file_name": "Abhishek_Bhadoriya_Resume.pdf",
+    "page": 2,
+    "right_chunks": [
+      "Abhishek_Bhadoriya_Resume.pdf-p2-c1"
+    ],
+    "vector_rank": 1,
+    "vector_returned": 42,
+    "bm25_rank": 1,
+    "fetched_count": 4,
+    "in_fetched_10": true,
+    "rerank_position": 1,
+    "in_final_3": true,
+    "final_3": [
+      "Abhishek_Bhadoriya_Resume.pdf-p2-c1",
+      "Abhishek_Bhadoriya_Resume.pdf-p1-c4",
+      "Abhishek_Bhadoriya_Resume.pdf-p1-c5"
+    ],
+    "hybrid_final_3": [
+      "Abhishek_Bhadoriya_Resume.pdf-p2-c1",
+      "Abhishek_Bhadoriya_Resume.pdf-p2-c0",
+      "mdu-common-ordinance.pdf-p3-c5"
+    ],
+    "in_hybrid_final_3": true,
+    "app_answer": "DB Console stops a read after 20 seconds.",
+    "right_chunk_distance": 0.681,
+    "in_final_3_without_distance_limit": null,
+    "no_limit_final_3": [],
+    "hybrid_answer": null
+  },
+  {
+    "id": 57,
+    "question": "Which SQL commands run inside a read-only transaction?",
+    "correct_answer": "SELECT, SHOW, DESCRIBE and EXPLAIN.",
+    "file_name": "Abhishek_Bhadoriya_Resume.pdf",
+    "page": 2,
+    "right_chunks": [
+      "Abhishek_Bhadoriya_Resume.pdf-p2-c1"
+    ],
+    "vector_rank": 1,
+    "vector_returned": 42,
+    "bm25_rank": 1,
+    "fetched_count": 5,
+    "in_fetched_10": true,
+    "rerank_position": 1,
+    "in_final_3": true,
+    "final_3": [
+      "Abhishek_Bhadoriya_Resume.pdf-p2-c1",
+      "Abhishek_Bhadoriya_Resume.pdf-p1-c4",
+      "Abhishek_Bhadoriya_Resume.pdf-p1-c7"
+    ],
+    "hybrid_final_3": [
+      "Abhishek_Bhadoriya_Resume.pdf-p2-c1",
+      "Abhishek_Bhadoriya_Resume.pdf-p1-c4",
+      "Abhishek_Bhadoriya_Resume.pdf-p1-c7"
+    ],
+    "in_hybrid_final_3": true,
+    "app_answer": "SELECT, SHOW, DESCRIBE, and EXPLAIN run inside a read-only transaction.",
+    "right_chunk_distance": 0.611,
+    "in_final_3_without_distance_limit": null,
+    "no_limit_final_3": [],
+    "hybrid_answer": null
+  },
+  {
+    "id": 58,
+    "question": "Which part of CollabSphere checks JWT tokens?",
+    "correct_answer": "The API gateway.",
+    "file_name": "Abhishek_Bhadoriya_Resume.pdf",
+    "page": 1,
+    "right_chunks": [
+      "Abhishek_Bhadoriya_Resume.pdf-p1-c7"
+    ],
+    "vector_rank": 2,
+    "vector_returned": 42,
+    "bm25_rank": 1,
+    "fetched_count": 2,
+    "in_fetched_10": true,
+    "rerank_position": 1,
+    "in_final_3": true,
+    "final_3": [
+      "Abhishek_Bhadoriya_Resume.pdf-p1-c7",
+      "Abhishek_Bhadoriya_Resume.pdf-p1-c6"
+    ],
+    "hybrid_final_3": [
+      "Abhishek_Bhadoriya_Resume.pdf-p1-c7",
+      "Abhishek_Bhadoriya_Resume.pdf-p1-c6",
+      "Abhishek_Bhadoriya_Resume.pdf-p1-c1"
+    ],
+    "in_hybrid_final_3": true,
+    "app_answer": "The API gateway checks JWT tokens in CollabSphere.",
+    "right_chunk_distance": 0.721,
+    "in_final_3_without_distance_limit": null,
+    "no_limit_final_3": [],
+    "hybrid_answer": null
+  },
+  {
+    "id": 59,
+    "question": "From which university is Abhishek doing MCA?",
+    "correct_answer": "Lovely Professional University (2025 to present).",
+    "file_name": "Abhishek_Bhadoriya_Resume.pdf",
+    "page": 2,
+    "right_chunks": [
+      "Abhishek_Bhadoriya_Resume.pdf-p2-c2"
+    ],
+    "vector_rank": 1,
+    "vector_returned": 42,
+    "bm25_rank": 1,
+    "fetched_count": 10,
+    "in_fetched_10": true,
+    "rerank_position": 1,
+    "in_final_3": true,
+    "final_3": [
+      "Abhishek_Bhadoriya_Resume.pdf-p2-c2",
+      "Abhishek_Bhadoriya_Resume.pdf-p2-c1",
+      "Abhishek_Bhadoriya_Resume.pdf-p1-c3"
+    ],
+    "hybrid_final_3": [
+      "Abhishek_Bhadoriya_Resume.pdf-p2-c2",
+      "Abhishek_Bhadoriya_Resume.pdf-p2-c1",
+      "Abhishek_Bhadoriya_Resume.pdf-p1-c3"
+    ],
+    "in_hybrid_final_3": true,
+    "app_answer": "Abhishek is doing MCA from Lovely Professional University.",
+    "right_chunk_distance": 0.439,
+    "in_final_3_without_distance_limit": null,
+    "no_limit_final_3": [],
+    "hybrid_answer": null
+  },
+  {
+    "id": 60,
+    "question": "Which PHP framework does Abhishek know?",
+    "correct_answer": "Yii2.",
+    "file_name": "Abhishek_Bhadoriya_Resume.pdf",
+    "page": 1,
+    "right_chunks": [
+      "Abhishek_Bhadoriya_Resume.pdf-p1-c1"
+    ],
+    "vector_rank": 1,
+    "vector_returned": 42,
+    "bm25_rank": 1,
+    "fetched_count": 10,
+    "in_fetched_10": true,
+    "rerank_position": 3,
+    "in_final_3": true,
+    "final_3": [
+      "Abhishek_Bhadoriya_Resume.pdf-p1-c8",
+      "Abhishek_Bhadoriya_Resume.pdf-p1-c7",
+      "Abhishek_Bhadoriya_Resume.pdf-p1-c1"
+    ],
+    "hybrid_final_3": [
+      "Abhishek_Bhadoriya_Resume.pdf-p1-c8",
+      "Abhishek_Bhadoriya_Resume.pdf-p1-c7",
+      "Abhishek_Bhadoriya_Resume.pdf-p1-c1"
+    ],
+    "in_hybrid_final_3": true,
+    "app_answer": "The context mentions \"Yii2\" as a PHP framework, so Abhishek knows Yii2.",
+    "right_chunk_distance": 0.516,
+    "in_final_3_without_distance_limit": null,
+    "no_limit_final_3": [],
+    "hybrid_answer": null
+  }
+]

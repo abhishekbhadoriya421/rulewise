@@ -1,0 +1,162 @@
+[
+  {
+    "id": 41,
+    "question": "What does clause 9(iii) say?",
+    "correct_answer": "40% is needed in the aggregate of each theory paper and internal assessment (and practical, where it is part of the theory paper).",
+    "file_name": "mdu-common-ordinance.pdf",
+    "page": 2,
+    "proof": "iii) 40% in the aggregate of each theory paper and internal assessment"
+  },
+  {
+    "id": 42,
+    "question": "What does clause 11(i) say?",
+    "correct_answer": "A candidate who fails or misses a semester exam can clear re-appear papers, or improve the result, within seven years.",
+    "file_name": "mdu-common-ordinance.pdf",
+    "page": 3,
+    "proof": "will be allowed to clear the re-appear paper(s)"
+  },
+  {
+    "id": 43,
+    "question": "What does clause 7(c) say?",
+    "correct_answer": "At least 75% of lectures must be attended in theory and practical; up to 20% shortage can be relaxed.",
+    "file_name": "mdu-common-ordinance.pdf",
+    "page": 2,
+    "proof": "c. Has attended not less than 75% of lectures delivered"
+  },
+  {
+    "id": 44,
+    "question": "What does clause 7(d) say?",
+    "correct_answer": "B.A./B.Sc./B.Com. B.Ed. students need at least 25% in the aggregate of all subjects in the House Examination.",
+    "file_name": "mdu-common-ordinance.pdf",
+    "page": 2,
+    "proof": "less than 25% marks in the aggregate of all the subjects"
+  },
+  {
+    "id": 45,
+    "question": "Which clause is about grace marks?",
+    "correct_answer": "Clause 14.",
+    "file_name": "mdu-common-ordinance.pdf",
+    "page": 3,
+    "proof": "14. The grace marks will be allowed as per University rules."
+  },
+  {
+    "id": 46,
+    "question": "Which clause is about the medium of instruction?",
+    "correct_answer": "Clause 8.",
+    "file_name": "mdu-common-ordinance.pdf",
+    "page": 2,
+    "proof": "8. Unless specifically provided in the syllabus, the medium of instruction"
+  },
+  {
+    "id": 47,
+    "question": "How are marks counted for a student who migrates from another University?",
+    "correct_answer": "Only marks obtained in this University count, increased proportionately to the maximum marks of M.D.University.",
+    "file_name": "mdu-common-ordinance.pdf",
+    "page": 4,
+    "proof": "A candidate who is permitted to migrate from any other University"
+  },
+  {
+    "id": 48,
+    "question": "Can compartment candidates take admission?",
+    "correct_answer": "No, candidates placed under compartment in the qualifying examination are not eligible.",
+    "file_name": "mdu-common-ordinance.pdf",
+    "page": 1,
+    "proof": "Candidates placed under compartment in the qualifying examination shall not be eligible for admission"
+  },
+  {
+    "id": 49,
+    "question": "What will be notified in the Admission Brochure?",
+    "correct_answer": "Other conditions such as percentage of marks in the qualifying examination and subject combination.",
+    "file_name": "mdu-common-ordinance.pdf",
+    "page": 1,
+    "proof": "shall be notified in the Admission Brochure"
+  },
+  {
+    "id": 50,
+    "question": "What does the Academic Council prescribe?",
+    "correct_answer": "The syllabus and scheme of examination.",
+    "file_name": "mdu-common-ordinance.pdf",
+    "page": 1,
+    "proof": "scheme of examination prescribed by the Academic Council"
+  },
+  {
+    "id": 51,
+    "question": "Do I have to pay the dues again if I become ineligible for promotion?",
+    "correct_answer": "No.",
+    "file_name": "mdu-common-ordinance.pdf",
+    "page": 3,
+    "proof": "shall not be required to pay the dues again"
+  },
+  {
+    "id": 52,
+    "question": "Where was Winston used?",
+    "correct_answer": "For logging, in the APIs built at Samarth E-Gov.",
+    "file_name": "Abhishek_Bhadoriya_Resume.pdf",
+    "page": 1,
+    "proof": "rate limiting, validation and Winston logging"
+  },
+  {
+    "id": 53,
+    "question": "What is the batch size of the Redis queue?",
+    "correct_answer": "5,000.",
+    "file_name": "Abhishek_Bhadoriya_Resume.pdf",
+    "page": 1,
+    "proof": "using a Redis queue in batches of 5,000"
+  },
+  {
+    "id": 54,
+    "question": "Which design pattern was used for promotion rules?",
+    "correct_answer": "The Factory design pattern.",
+    "file_name": "Abhishek_Bhadoriya_Resume.pdf",
+    "page": 1,
+    "proof": "Used the Factory design pattern"
+  },
+  {
+    "id": 55,
+    "question": "How many years of prices was StockBot trained on?",
+    "correct_answer": "10 years.",
+    "file_name": "Abhishek_Bhadoriya_Resume.pdf",
+    "page": 2,
+    "proof": "Trained a gradient boosting model on 10 years of prices"
+  },
+  {
+    "id": 56,
+    "question": "After how many seconds does DB Console stop a read?",
+    "correct_answer": "20 seconds.",
+    "file_name": "Abhishek_Bhadoriya_Resume.pdf",
+    "page": 2,
+    "proof": "stops any read that runs longer than 20 seconds"
+  },
+  {
+    "id": 57,
+    "question": "Which SQL commands run inside a read-only transaction?",
+    "correct_answer": "SELECT, SHOW, DESCRIBE and EXPLAIN.",
+    "file_name": "Abhishek_Bhadoriya_Resume.pdf",
+    "page": 2,
+    "proof": "DESCRIBE and EXPLAIN inside a read-only transaction"
+  },
+  {
+    "id": 58,
+    "question": "Which part of CollabSphere checks JWT tokens?",
+    "correct_answer": "The API gateway.",
+    "file_name": "Abhishek_Bhadoriya_Resume.pdf",
+    "page": 1,
+    "proof": "The API gateway checks JWT tokens"
+  },
+  {
+    "id": 59,
+    "question": "From which university is Abhishek doing MCA?",
+    "correct_answer": "Lovely Professional University (2025 to present).",
+    "file_name": "Abhishek_Bhadoriya_Resume.pdf",
+    "page": 2,
+    "proof": "Master of Computer Applications (MCA), Lovely Professional University"
+  },
+  {
+    "id": 60,
+    "question": "Which PHP framework does Abhishek know?",
+    "correct_answer": "Yii2.",
+    "file_name": "Abhishek_Bhadoriya_Resume.pdf",
+    "page": 1,
+    "proof": "Express.js, FastAPI, Yii2"
+  }
+]
