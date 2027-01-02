@@ -3,7 +3,8 @@ from app.schemas.ask import AskRequest,AskResponse
 from app.services.retriever import Retriever
 from app.db import get_collection
 from app.services.llm import LLM
-from app.services.reranker import Reranker
+from app.services.reranker import Reranker  
+from app.services.cache import set_cache,get_cache
 
 router = APIRouter()
 retriever = Retriever(get_collection())
@@ -13,6 +14,12 @@ reranker = Reranker()
 @router.post("/ask",response_model=AskResponse)
 def ask(request: AskRequest):
     question = request.question
+    
+    # check if cahce exist
+    data = get_cache(question)
+    if data:
+        return data
+    
     chunks = retriever.search(question,10)
     if not chunks:
         return {"answer": "Information not found in the rulebook"}
@@ -29,4 +36,6 @@ def ask(request: AskRequest):
         item = {"file_name":chunk['file_name'],"page":chunk["page"]}
         if item not in sources:
             sources.append(item)
+    # save cache
+    set_cache(question,{"answer":answer,"sources": sources})
     return {"answer":answer,"sources": sources}

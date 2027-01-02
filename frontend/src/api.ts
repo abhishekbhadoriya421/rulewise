@@ -78,3 +78,8 @@ export async function uploadDocument(file: File) {
     throw error
   }
 }
+
+/** Deletes the backend's saved answers. */
+export async function clearCache() {
+  await request('/cache', { method: 'DELETE' })
+}
