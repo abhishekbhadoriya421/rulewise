@@ -1,4 +1,5 @@
 from fastapi import APIRouter,UploadFile,HTTPException
+from app.services.cache import clear_cache
 import shutil
 from pathlib import Path
 from app.ingest import Ingest
@@ -17,6 +18,7 @@ def upload(file:UploadFile):
         shutil.copyfileobj(file.file,saved_file)
 
     Ingest("data/"+file_name).run()
+    clear_cache()
     return {"file_name":file.filename,"status":"File Saved Successfully"}
 
 
