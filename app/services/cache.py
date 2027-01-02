@@ -22,3 +22,7 @@ def get_cache(key):
         return None
     return json.loads(value_dumps)
 
+
+def clear_cache():
+    for key in rds.scan_iter("answer:*"):
+        rds.delete(key)
